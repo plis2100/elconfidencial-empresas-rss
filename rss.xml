@@ -5,9 +5,18 @@
     <link>https://www.elconfidencial.com/empresas/</link>
     <description>Todas las noticias de la sección Empresas de El Confidencial.</description>
     <language>es</language>
-    <lastBuildDate>Sat, 28 Nov 2026 15:14:32 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:47:12 +0100</lastBuildDate>
     <generator>GitHub Actions RSS Generator</generator>
     <ns0:link href="https://raw.githubusercontent.com/plis2100/elconfidencial-empresas-rss/main/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bruselas autoriza sin condiciones la compra de Allfunds por Deutsche Börse</title>
+      <link>https://www.elconfidencial.com/empresas/2026-11-28/adquisicion-deutsche-borse-allfunds-aprobada-1hms-1svm_4474788/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-11-28/adquisicion-deutsche-borse-allfunds-aprobada-1hms-1svm_4474788/</guid>
+      <pubDate>Sat, 28 Nov 2026 15:00:00 +0000</pubDate>
+      <description>El Ejecutivo comunitario dio el visto bueno a la transacción tras completar la primera fase de su análisis, al concluir que la operación no plantea problemas de competencia en el Espacio Económico Europeo</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/pQ9Z_Zk8CNHh66Hg7gxYf_OQASI=/0x0:900x543/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fdfd%2Fe17%2Fa5b%2Fdfde17a5b5b2203f13e74c62748e7de6.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>En plena era de la IA, el boca a boca sigue decidiendo qué operador contratamos</title>
       <link>https://www.elconfidencial.com/empresas/2026-11-28/plena-era-ia-boca-a-boca-contratamos-bra_4469061/</link>
@@ -90,15 +99,6 @@
       <enclosure url="https://images.ecestaticos.com/qh6O064nzyeRV5sXABXdxGxCHAU=/0x0:1200x900/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd36%2F389%2F74a%2Fd3638974a8bf149882986e94cb115111.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>ISDIN reclama a Europa medidas más preventivas para proteger a las marcas frente a las infracciones en el entorno digital</title>
-      <link>https://www.elconfidencial.com/empresas/2026-11-27/isdin-dsa-modelo-preventivo-contenidos-ilicitos-1hms-1svm_4474283/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-11-27/isdin-dsa-modelo-preventivo-contenidos-ilicitos-1hms-1svm_4474283/</guid>
-      <pubDate>Fri, 27 Nov 2026 13:12:00 +0000</pubDate>
-      <description>Durante un foro celebrado en Barcelona, la compañía reclama cooperación reforzada para detectar reincidencias y anticiparse a fraudes que perjudican a los consumidores</description>
-      <author>Servimedia</author>
-      <enclosure url="https://images.ecestaticos.com/RqpBUB-gDGrDa6YlV6_mhLjzvEU=/0x0:1024x768/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F8db%2F7d9%2F767%2F8db7d976744ff3832f882fa1e45634dc.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>Simón fulmina al director de Comunicación de Indra tras lanzar el plan estratégico y a dos días del 29-N</title>
       <link>https://www.elconfidencial.com/empresas/2026-11-27/simon-fulmina-al-director-de-comunicacion-y-marca-de-indra-a-dos-dias-de-las-elecciones_4474317/</link>
       <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-11-27/simon-fulmina-al-director-de-comunicacion-y-marca-de-indra-a-dos-dias-de-las-elecciones_4474317/</guid>
@@ -142,6 +142,15 @@
       <description>El fundador y presidente de Bodegas Familiares Matarromera se sienta en el sofá de El Arte de Crear para repasar casi cuatro décadas de aventura: del despacho de la Administración a la viña</description>
       <author>Sonia Pardo</author>
       <enclosure url="https://images.ecestaticos.com/dkcobG5JQ4VzrizqnvlpLj5CSRs=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fed8%2Fbe9%2Fbdf%2Fed8be9bdfae73a5fff4b93c31c8ffdd2.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>ISDIN reclama a Europa medidas más preventivas para proteger a las marcas frente a las infracciones en el entorno digital</title>
+      <link>https://www.elconfidencial.com/empresas/2026-11-27/isdin-dsa-modelo-preventivo-contenidos-ilicitos-1hms-1svm_4474283/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-11-27/isdin-dsa-modelo-preventivo-contenidos-ilicitos-1hms-1svm_4474283/</guid>
+      <pubDate>Fri, 27 Nov 2026 13:12:00 +0000</pubDate>
+      <description>Durante un foro celebrado en Barcelona, la compañía reclama cooperación reforzada para detectar reincidencias y anticiparse a fraudes que perjudican a los consumidores</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/RqpBUB-gDGrDa6YlV6_mhLjzvEU=/0x0:1024x768/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F8db%2F7d9%2F767%2F8db7d976744ff3832f882fa1e45634dc.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Grifols compra 47 centros de donación de plasma de Biotest por 220 millones</title>
