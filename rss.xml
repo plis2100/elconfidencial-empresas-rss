@@ -5,9 +5,36 @@
     <link>https://www.elconfidencial.com/empresas/</link>
     <description>Todas las noticias de la sección Empresas de El Confidencial.</description>
     <language>es</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:58:23 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:44:57 +0100</lastBuildDate>
     <generator>GitHub Actions RSS Generator</generator>
     <ns0:link href="https://raw.githubusercontent.com/plis2100/elconfidencial-empresas-rss/main/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Qué dice el termómetro sobre tus próximas facturas de luz y gas</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-01/termometro-facturas-luz-gas-bra_4472943/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-01/termometro-facturas-luz-gas-bra_4472943/</guid>
+      <pubDate>Tue, 01 Dec 2026 04:00:00 +0000</pubDate>
+      <description>La nueva 'app' de Naturgy combina la previsión meteorológica a siete días con información sobre el mercado energético y un asistente con IA generativa disponible las 24 horas</description>
+      <author>EC Brands</author>
+      <enclosure url="https://images.ecestaticos.com/jYPVt4YNE9BwvK_L3QGBYy2VOSE=/0x0:1200x900/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F482%2F8b3%2F570%2F4828b35709d405bc456dba553843b27c.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>La marca España gana fuerza a pesar del contexto geopolítico</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-01/marcas-espanolas-competitividad-internacional-1hms-bra_4475695/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-01/marcas-espanolas-competitividad-internacional-1hms-bra_4475695/</guid>
+      <pubDate>Tue, 01 Dec 2026 04:00:00 +0000</pubDate>
+      <description>Los expertos apuestan por mantener la confianza y las ventajas competitivas en pleno proceso de expansión</description>
+      <author>Sara Cordero</author>
+      <enclosure url="https://images.ecestaticos.com/qPear_WCJ-NGuQKdFfTc4AZX8OU=/0x0:1920x1280/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fcc4%2F7b1%2F665%2Fcc47b1665d2b27922ea563a3c9de3249.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Sacyr cierra una financiación por 343 millones para ampliar dos aeropuertos en Chile</title>
+      <link>https://www.elconfidencial.com/empresas/2026-11-30/sacyr-cierra-una-financiacion-por-343-millones-chile_4475973/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-11-30/sacyr-cierra-una-financiacion-por-343-millones-chile_4475973/</guid>
+      <pubDate>Mon, 30 Nov 2026 17:20:00 +0000</pubDate>
+      <description>Este proyecto prevé la operación, modernización y ampliación de los aeropuertos Andrés Sabella de Antofagasta y Desierto de Atacama en Caldera y prevé una inversión en obras de aproximadamente 319 millones</description>
+      <author>EFE</author>
+      <enclosure url="https://images.ecestaticos.com/SHaswJGpEos_JKeQaW9LEqGPhWE=/0x0:1135x626/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff77%2Fdcb%2F2d5%2Ff77dcb2d508b839e0c19c6c31ba28ece.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>La UE impone seis meses de cuotas de importación a los coches híbridos desde este martes</title>
       <link>https://www.elconfidencial.com/empresas/2026-11-30/ue-cuotas-importacion-hibridos-china-1hms_4475925/</link>
@@ -81,15 +108,6 @@
       <enclosure url="https://images.ecestaticos.com/6VOp_p0erq2g6Fh1MJd4qFdN_ws=/0x0:2272x1512/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F641%2Fcf9%2F655%2F641cf9655c3f634b9b6c7980daa94176.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Adiós al ticket en la guantera: así controlan las pymes cada euro que gastan en combustible</title>
-      <link>https://www.elconfidencial.com/empresas/2026-11-30/plataforma-control-gasto-combustible-bra_4472486/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-11-30/plataforma-control-gasto-combustible-bra_4472486/</guid>
-      <pubDate>Mon, 30 Nov 2026 04:00:00 +0000</pubDate>
-      <description>La plataforma de Plenergy Flotas permite acabar con los sobrecostes ocultos en carretera, a través del pago mediante PIN, los límites de gasto y la facturación centralizada</description>
-      <author>EC Brands</author>
-      <enclosure url="https://images.ecestaticos.com/LRX5H6SoaGh2ns0X1nHjs0-Fl0s=/0x0:1200x900/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F14b%2F435%2F410%2F14b4354107138c28585377098b3f6363.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>Premios 'Empresarios con raíces', en imágenes</title>
       <link>https://www.elconfidencial.com/empresas/2026-10-26/premios-empresarios-emprendimiento-bra_4451931/</link>
       <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-10-26/premios-empresarios-emprendimiento-bra_4451931/</guid>
@@ -124,6 +142,15 @@
       <description>El fundador y presidente de Bodegas Familiares Matarromera se sienta en el sofá de El Arte de Crear para repasar casi cuatro décadas de aventura: del despacho de la Administración a la viña</description>
       <author>Sonia Pardo</author>
       <enclosure url="https://images.ecestaticos.com/dkcobG5JQ4VzrizqnvlpLj5CSRs=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fed8%2Fbe9%2Fbdf%2Fed8be9bdfae73a5fff4b93c31c8ffdd2.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Adiós al ticket en la guantera: así controlan las pymes cada euro que gastan en combustible</title>
+      <link>https://www.elconfidencial.com/empresas/2026-11-30/plataforma-control-gasto-combustible-bra_4472486/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-11-30/plataforma-control-gasto-combustible-bra_4472486/</guid>
+      <pubDate>Mon, 30 Nov 2026 04:00:00 +0000</pubDate>
+      <description>La plataforma de Plenergy Flotas permite acabar con los sobrecostes ocultos en carretera, a través del pago mediante PIN, los límites de gasto y la facturación centralizada</description>
+      <author>EC Brands</author>
+      <enclosure url="https://images.ecestaticos.com/LRX5H6SoaGh2ns0X1nHjs0-Fl0s=/0x0:1200x900/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F14b%2F435%2F410%2F14b4354107138c28585377098b3f6363.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Laura Erra: "Todo empezó con una pregunta: ¿y si hacemos la leche sin la vaca?"</title>
