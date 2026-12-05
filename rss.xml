@@ -5,9 +5,45 @@
     <link>https://www.elconfidencial.com/empresas/</link>
     <description>Todas las noticias de la sección Empresas de El Confidencial.</description>
     <language>es</language>
-    <lastBuildDate>Fri, 04 Dec 2026 16:59:02 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:24:58 +0100</lastBuildDate>
     <generator>GitHub Actions RSS Generator</generator>
     <ns0:link href="https://raw.githubusercontent.com/plis2100/elconfidencial-empresas-rss/main/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Javier, dueño de un bar en Benidorm: "Cuanto más subimos el sueldo, más retención tiene el trabajador, menos gana y más se lleva el Estado"</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-05/dueno-bar-benidorm-subir-sueldo-retencion_4477236/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-05/dueno-bar-benidorm-subir-sueldo-retencion_4477236/</guid>
+      <pubDate>Sat, 05 Dec 2026 05:30:00 +0000</pubDate>
+      <description>Tres de cada cuatro empresas hosteleras no cubren sus vacantes y el 62% de los comensales se ha planteado irse sin pagar por la espera. En la costa alicantina, el precio del alquiler bloquea la llegada de profesionales de Madrid o Albacete</description>
+      <author>J. M.</author>
+      <enclosure url="https://images.ecestaticos.com/gYA3_5tp6z-emk7DW67BmCwR8H4=/0x51:1000x613/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F1a1%2Fe9d%2F310%2F1a1e9d3102c41ea2941e757176ae51ee.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Cox gana en Brasil otra concesión de 90 millones de euros en la primera licitación de almacenamiento de energía de la historia del país</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-04/cox-almacenamiento-energia-baterias-brasil-1hms-1svm_4479304/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-04/cox-almacenamiento-energia-baterias-brasil-1hms-1svm_4479304/</guid>
+      <pubDate>Fri, 04 Dec 2026 20:31:00 +0000</pubDate>
+      <description>La infraestructura tendrá una inversión de 30 millones de euros y está previsto que entre en servicio en agosto de 2028</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/xkeW2RN9DshnHPZALhWvOpsLOmY=/0x0:875x694/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F703%2F102%2Fdf9%2F703102df94546035e88791cd39c9ff91.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>MatHolding compra el 70% de la israelí Netafim, valorada en unos 1.100 millones</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-04/matholding-compra-netafim-1hms_4479186/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-04/matholding-compra-netafim-1hms_4479186/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:14:00 +0000</pubDate>
+      <description>El cierre, previsto para mediados de 2027 tras los permisos regulatorios, incorpora a Tikehau Capital como nuevo socio financiero</description>
+      <author>EFE</author>
+      <enclosure url="https://images.ecestaticos.com/lNB3aJAzEYR1hNXMQsO8Oc_wJ5A=/0x0:2272x1514/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb6c%2F5d8%2Fd11%2Fb6c5d8d115819fdfd7f4bf15e371e715.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>MatHolding firma un acuerdo con Orbia para adquirir Netafim</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-04/matholding-adquiere-netafim-riego-precision-1hms-1svm_4479157/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-04/matholding-adquiere-netafim-riego-precision-1hms-1svm_4479157/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:55:00 +0000</pubDate>
+      <description>La operación, valorada en 1.200 millones de dólares, queda pendiente de autorizaciones y prevé completarse a mediados de 2027, con Tikehau Capital como socio financiero</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/np8NnVHIW_gZUwOKQxNQMaOAo8k=/0x0:1183x857/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F3f5%2Fe48%2F016%2F3f5e480164931c045b38b795531d7b0c.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Plus Ultra retrasa la presentación del concurso de acreedores hasta la próxima semana</title>
       <link>https://www.elconfidencial.com/empresas/2026-12-04/plus-ultra-aplaza-concurso-acreedores-1hms_4479134/</link>
@@ -72,33 +108,6 @@
       <enclosure url="https://images.ecestaticos.com/YSGN9pmSBdsH5fDX9cemx85zSLc=/0x0:2272x1279/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd4c%2Fa8d%2F7ca%2Fd4ca8d7ca791857dd3f217caa970fff9.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Las claves industriales para reforzar el suministro  de diésel y queroseno ante la incertidumbre logística</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-04/suministro-diesel-queresono-espana-bra_4477039/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-04/suministro-diesel-queresono-espana-bra_4477039/</guid>
-      <pubDate>Fri, 04 Dec 2026 04:00:00 +0000</pubDate>
-      <description>Mientras Europa arrastra un déficit estructural de estos combustibles, disponer de capacidad de refino en España ayuda a reducir la exposición a las disrupciones del transporte marítimo y a la volatilidad de los mercados internacionales</description>
-      <author>EC Brands</author>
-      <enclosure url="https://images.ecestaticos.com/bKRDOs_eZhbROA0nNmUkc4EPFwU=/0x0:1200x900/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fcee%2F493%2F60b%2Fcee49360b828d9582a38ddc4477a61d9.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>TSK nombra a Beatriz García Rico nueva presidenta tras la muerte de Sabino García Vallina</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-03/tsk-nueva-presidenta-beatriz-garcia-rico_4478441/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-03/tsk-nueva-presidenta-beatriz-garcia-rico_4478441/</guid>
-      <pubDate>Thu, 03 Dec 2026 17:46:00 +0000</pubDate>
-      <description>Su nombramiento responde a la voluntad de garantizar la continuidad del proyecto empresarial, preservando los valores y la cultura corporativa que han marcado la trayectoria de la compañía</description>
-      <author>Europa Press</author>
-      <enclosure url="https://images.ecestaticos.com/d4x5pTklmV_oIzpQvP1DwsVDfQ0=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ffc6%2F1fb%2F1c3%2Ffc61fb1c31a09c3aea8e5f47bbb89146.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Cabify anuncia un ERE de hasta 130 empleados en España, un 10% de la plantilla</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-03/cabify-ere-reestructuracion-plantilla-1hms_4478398/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-03/cabify-ere-reestructuracion-plantilla-1hms_4478398/</guid>
-      <pubDate>Thu, 03 Dec 2026 16:39:00 +0000</pubDate>
-      <description>El ERE tiene como finalidad reforzar la sostenibilidad a largo plazo, con una estructura más integrada y simplificada para revertir la dinámica de pérdida de rentabilidad y responder a las nuevas posibilidades tecnológicas</description>
-      <author>Europa Press</author>
-      <enclosure url="https://images.ecestaticos.com/UmSblbK0Y48fyfQEMqXDl3m09-o=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F7bc%2Ff2e%2F274%2F7bcf2e2747979c4eb672cc7764269412.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>Premios 'Empresarios con raíces', en imágenes</title>
       <link>https://www.elconfidencial.com/empresas/2026-10-26/premios-empresarios-emprendimiento-bra_4451931/</link>
       <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-10-26/premios-empresarios-emprendimiento-bra_4451931/</guid>
@@ -133,6 +142,33 @@
       <description>El fundador y presidente de Bodegas Familiares Matarromera se sienta en el sofá de El Arte de Crear para repasar casi cuatro décadas de aventura: del despacho de la Administración a la viña</description>
       <author>Sonia Pardo</author>
       <enclosure url="https://images.ecestaticos.com/dkcobG5JQ4VzrizqnvlpLj5CSRs=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fed8%2Fbe9%2Fbdf%2Fed8be9bdfae73a5fff4b93c31c8ffdd2.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Las claves industriales para reforzar el suministro  de diésel y queroseno ante la incertidumbre logística</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-04/suministro-diesel-queresono-espana-bra_4477039/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-04/suministro-diesel-queresono-espana-bra_4477039/</guid>
+      <pubDate>Fri, 04 Dec 2026 04:00:00 +0000</pubDate>
+      <description>Mientras Europa arrastra un déficit estructural de estos combustibles, disponer de capacidad de refino en España ayuda a reducir la exposición a las disrupciones del transporte marítimo y a la volatilidad de los mercados internacionales</description>
+      <author>EC Brands</author>
+      <enclosure url="https://images.ecestaticos.com/bKRDOs_eZhbROA0nNmUkc4EPFwU=/0x0:1200x900/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fcee%2F493%2F60b%2Fcee49360b828d9582a38ddc4477a61d9.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>TSK nombra a Beatriz García Rico nueva presidenta tras la muerte de Sabino García Vallina</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-03/tsk-nueva-presidenta-beatriz-garcia-rico_4478441/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-03/tsk-nueva-presidenta-beatriz-garcia-rico_4478441/</guid>
+      <pubDate>Thu, 03 Dec 2026 17:46:00 +0000</pubDate>
+      <description>Su nombramiento responde a la voluntad de garantizar la continuidad del proyecto empresarial, preservando los valores y la cultura corporativa que han marcado la trayectoria de la compañía</description>
+      <author>Europa Press</author>
+      <enclosure url="https://images.ecestaticos.com/d4x5pTklmV_oIzpQvP1DwsVDfQ0=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ffc6%2F1fb%2F1c3%2Ffc61fb1c31a09c3aea8e5f47bbb89146.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Cabify anuncia un ERE de hasta 130 empleados en España, un 10% de la plantilla</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-03/cabify-ere-reestructuracion-plantilla-1hms_4478398/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-03/cabify-ere-reestructuracion-plantilla-1hms_4478398/</guid>
+      <pubDate>Thu, 03 Dec 2026 16:39:00 +0000</pubDate>
+      <description>El ERE tiene como finalidad reforzar la sostenibilidad a largo plazo, con una estructura más integrada y simplificada para revertir la dinámica de pérdida de rentabilidad y responder a las nuevas posibilidades tecnológicas</description>
+      <author>Europa Press</author>
+      <enclosure url="https://images.ecestaticos.com/UmSblbK0Y48fyfQEMqXDl3m09-o=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F7bc%2Ff2e%2F274%2F7bcf2e2747979c4eb672cc7764269412.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Laura Erra: "Todo empezó con una pregunta: ¿y si hacemos la leche sin la vaca?"</title>
