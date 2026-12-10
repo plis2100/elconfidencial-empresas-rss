@@ -5,7 +5,7 @@
     <link>https://www.elconfidencial.com/empresas/</link>
     <description>Todas las noticias de la sección Empresas de El Confidencial.</description>
     <language>es</language>
-    <lastBuildDate>Wed, 09 Dec 2026 19:59:44 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:18:39 +0100</lastBuildDate>
     <generator>GitHub Actions RSS Generator</generator>
     <ns0:link href="https://raw.githubusercontent.com/plis2100/elconfidencial-empresas-rss/main/rss.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -71,15 +71,6 @@
       <enclosure url="https://images.ecestaticos.com/j9Ft-bgPvLx5aiBER60g3HOaTts=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F8fa%2Ff50%2F4cc%2F8faf504cc549c14910cb61d4738aa91f.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Europastry refuerza su producción en Estados Unidos con una inversión para ampliar la fabricación de Cristallino</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-09/europastry-inversion-cristallino-estados-unidos-1hms-1svm_4480480/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-09/europastry-inversion-cristallino-estados-unidos-1hms-1svm_4480480/</guid>
-      <pubDate>Wed, 09 Dec 2026 09:36:00 +0000</pubDate>
-      <description>La fábrica neoyorquina incorporará nuevos formatos para atender la demanda creciente, mientras el grupo prepara otra ampliación en Nueva Jersey</description>
-      <author>Servimedia</author>
-      <enclosure url="https://images.ecestaticos.com/AGuIVAGIKeirhDyMtLyk9njeVww=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F814%2Fc91%2Fc3a%2F814c91c3ad12bc862303a87a0c7eb0cf.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>Premios 'Empresarios con raíces', en imágenes</title>
       <link>https://www.elconfidencial.com/empresas/2026-10-26/premios-empresarios-emprendimiento-bra_4451931/</link>
       <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-10-26/premios-empresarios-emprendimiento-bra_4451931/</guid>
@@ -141,6 +132,24 @@
       <description>El consejero delegado de Vicky Foods comparte en El Arte de Crear una manera de hacer empresa donde las personas están siempre en el centro y donde el legado de su madre, sigue marcando el rumbo de una de las grandes compañías alimentación</description>
       <author>Sonia Pardo</author>
       <enclosure url="https://images.ecestaticos.com/nTOPoQ3Pd2z7skrQOrbzgiazDUw=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F53b%2F1bb%2F400%2F53b1bb400e83ceef0ec66222d563ad81.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Ana Jaureguizar: "La belleza en España es una industria que aporta 19.000 millones cada año"</title>
+      <link>https://www.elconfidencial.com/empresas/2026-04-14/el-arte-de-crear-loreal-ana-jaureguizar-bra_4337018/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-04-14/el-arte-de-crear-loreal-ana-jaureguizar-bra_4337018/</guid>
+      <pubDate>Tue, 14 Apr 2026 03:00:00 +0000</pubDate>
+      <description>Ana Jaureguizar, directora general de L’Oréal Consumer Products en España y Portugal, comparte en El Arte de Crear una mirada íntima la belleza y el papel de las personas en una industria que transforma cada día nuestras vidas</description>
+      <author>Sonia Pardo</author>
+      <enclosure url="https://images.ecestaticos.com/-fzdfrYijf7l3xsmcGmogpCqu9A=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F157%2F83e%2F179%2F15783e179afe00e621f09011f4ecf4b5.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Europastry refuerza su producción en Estados Unidos con una inversión para ampliar la fabricación de Cristallino</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-09/europastry-inversion-cristallino-estados-unidos-1hms-1svm_4480480/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-09/europastry-inversion-cristallino-estados-unidos-1hms-1svm_4480480/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:36:00 +0000</pubDate>
+      <description>La fábrica neoyorquina incorporará nuevos formatos para atender la demanda creciente, mientras el grupo prepara otra ampliación en Nueva Jersey</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/AGuIVAGIKeirhDyMtLyk9njeVww=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F814%2Fc91%2Fc3a%2F814c91c3ad12bc862303a87a0c7eb0cf.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>El Manchester United vuela un 16% en Wall Street ante el interés de inversores saudíes en su compra</title>
@@ -258,15 +267,6 @@
       <description>La conexión submarina con Argelia eleva sus envíos en plena incertidumbre internacional y reabre el debate sobre construir un segundo tubo</description>
       <author>Servimedia</author>
       <enclosure url="https://images.ecestaticos.com/wJhIifKFBqkisrJATRf5DEOiClw=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F719%2F7a8%2F88a%2F7197a888a03ac83675095211d258b310.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Ana Jaureguizar: "La belleza en España es una industria que aporta 19.000 millones cada año"</title>
-      <link>https://www.elconfidencial.com/empresas/2026-04-14/el-arte-de-crear-loreal-ana-jaureguizar-bra_4337018/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-04-14/el-arte-de-crear-loreal-ana-jaureguizar-bra_4337018/</guid>
-      <pubDate>Tue, 14 Apr 2026 03:00:00 +0000</pubDate>
-      <description>Ana Jaureguizar, directora general de L’Oréal Consumer Products en España y Portugal, comparte en El Arte de Crear una mirada íntima la belleza y el papel de las personas en una industria que transforma cada día nuestras vidas</description>
-      <author>Sonia Pardo</author>
-      <enclosure url="https://images.ecestaticos.com/-fzdfrYijf7l3xsmcGmogpCqu9A=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F157%2F83e%2F179%2F15783e179afe00e621f09011f4ecf4b5.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Javier, dueño de un bar en Benidorm: "Cuanto más subimos el sueldo, más retención tiene el trabajador, menos gana y más se lleva el Estado"</title>
