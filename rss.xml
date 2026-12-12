@@ -5,70 +5,80 @@
     <link>https://www.elconfidencial.com/empresas/</link>
     <description>Todas las noticias de la sección Empresas de El Confidencial.</description>
     <language>es</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:18:39 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:46:18 +0100</lastBuildDate>
     <generator>GitHub Actions RSS Generator</generator>
     <ns0:link href="https://raw.githubusercontent.com/plis2100/elconfidencial-empresas-rss/main/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Ford Valencia comienza a negociar un nuevo ERTE para la plantilla con el 80% del salario</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-09/ford-valencia-nuevo-erte_4480865/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-09/ford-valencia-nuevo-erte_4480865/</guid>
-      <pubDate>Wed, 09 Dec 2026 15:24:00 +0000</pubDate>
-      <description>Esta medida, que empezaría a aplicarse en 2027, afectará a unos 4.100 trabajadores de la planta de Almussafes (Valencia) y contempla inicialmente el 80% del salario</description>
+      <title>Bidafarma inaugura su nuevo centro de distribución farmacéutica en la localidad sevillana de Camas</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-12/bidafarma-inaugura-centro-logistico-camas-1hms-1svm_4482925/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-12/bidafarma-inaugura-centro-logistico-camas-1hms-1svm_4482925/</guid>
+      <pubDate>Sat, 12 Dec 2026 10:27:00 +0000</pubDate>
+      <description>La entidad amplía su capacidad con 90 empleados, 32.000 referencias y 37 rutas para reforzar el suministro de medicamentos y apoyar a las farmacias de proximidad</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/AV1OcpVAEiAhs7G-gtd9qFkGMcY=/0x0:2272x1514/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F288%2F0b2%2Fa75%2F2880b2a75fbdce051df2a250621b8506.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Las empresas españolas refuerzan su presencia en EEUU pese a la incertidumbre arancelaria</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-11/empresas-espanolas-inversion-estados-unidos-1hms-1svm_4482282/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-11/empresas-espanolas-inversion-estados-unidos-1hms-1svm_4482282/</guid>
+      <pubDate>Fri, 11 Dec 2026 11:36:00 +0000</pubDate>
+      <description>Las compañías nacionales suman 56 adquisiciones hasta octubre y preparan nuevas fábricas y ampliaciones para consolidarse en el mercado norteamericano pese a los aranceles</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/cQzehJmwI-MFoKypNVKeZ8o8Xzw=/0x0:1200x799/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb82%2F011%2Faf0%2Fb82011af0102084f3e900cbaf532766a.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>TÜV SÜD propone conseguir una iluminación navideña con un menor impacto energético sin renunciar a la decoración</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-11/luces-navidenas-led-ahorro-energetico-1hms-1svm_4482253/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-11/luces-navidenas-led-ahorro-energetico-1hms-1svm_4482253/</guid>
+      <pubDate>Fri, 11 Dec 2026 10:54:00 +0000</pubDate>
+      <description>Usar tecnología de bajo consumo, programar los encendidos y revisar la seguridad reduce gastos, riesgos y residuos en hogares, comercios y municipios</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/1NE0H9Vyt2TS8kPMyESM9uUDAps=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff15%2F2d6%2Fd35%2Ff152d6d351750d6115a90aefc808e2ca.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Eroski alcanza un beneficio de 105,7 millones hasta el tercer trimestre, un 17% más</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-11/eroski-beneficio-tercer-trimestre-1tps_4482258/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-11/eroski-beneficio-tercer-trimestre-1tps_4482258/</guid>
+      <pubDate>Fri, 11 Dec 2026 10:49:00 +0000</pubDate>
+      <description>Sostiene una hoja de ruta orientada a un crecimiento rentable y sostenible, y aspira a consolidar su modelo de proximidad con una propuesta que equilibre marca propia, enseñas de fabricante y producto local</description>
       <author>EFE</author>
-      <enclosure url="https://images.ecestaticos.com/2PtXHmgLG67b__r0Sx4C8THVRzs=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fdc7%2Fb8d%2Fd8d%2Fdc7b8dd8dc3e329591a74b3f2ed29246.jpg" type="image/jpeg" />
+      <enclosure url="https://images.ecestaticos.com/kGXqgYNIgmzwErc9Irs06wb7txw=/0x0:996x560/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F556%2F0bb%2F3e0%2F5560bb3e0c912faee2f96b71aaf573ca.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Starlite y Billboard consolidan su alianza con la segunda edición de No.1s en Madrid</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-09/billboard-starlite-madrid-1hms-1svm_4480732/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-09/billboard-starlite-madrid-1hms-1svm_4480732/</guid>
-      <pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
-      <description>Antonio Orozco, Niña Pastori y otros seis intérpretes ya forman parte del cartel, junto a compositores, productores y ejecutivos de la industria musical</description>
+      <title>KKR prevé una economía global resiliente en 2027, pero advierte de un entorno más exigente para los inversores</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-11/kkr-previsiones-economia-inversion-1hms-1svm_4482105/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-11/kkr-previsiones-economia-inversion-1hms-1svm_4482105/</guid>
+      <pubDate>Fri, 11 Dec 2026 09:53:00 +0000</pubDate>
+      <description>La firma apuesta por Europa y sectores como defensa, redes eléctricas e infraestructuras, aunque recomienda cautela ante la inflación y el mayor coste de financiación</description>
       <author>Servimedia</author>
-      <enclosure url="https://images.ecestaticos.com/6zubbp_IJPXSKXcgPGAIX-QJZBg=/0x0:2560x1706/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F541%2Ffc7%2F733%2F541fc773339cd7cb8464ed896b670f2d.jpeg" type="image/jpeg" />
+      <enclosure url="https://images.ecestaticos.com/thPgGnzSdN0CouWLDpFs5VgWVk8=/0x0:2272x1514/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fee7%2Fad6%2F89a%2Fee7ad689adab1e4b169f37bd60ca4f66.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>El Valencia CF elige la oferta de Acciona para culminar la venta del suelo del viejo Mestalla por 170 millones</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-09/valencia-cf-adjudica-a-acciona-parcela-mestalla_4480623/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-09/valencia-cf-adjudica-a-acciona-parcela-mestalla_4480623/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:39:00 +0000</pubDate>
-      <description>El club de Peter Lim selecciona la oferta de los Entrecanales sobre la de Pryconsa-Atitlan con la intención "avanzar" y firmar la operación antes de fin de año</description>
-      <author>Víctor Romero. Valencia</author>
-      <enclosure url="https://images.ecestaticos.com/z9PTP51-yPIzFEqh_v6qN7GJvdI=/0x0:1584x876/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff15%2F982%2Ffe1%2Ff15982fe1d55d0aef710843f81824983.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>NABEP supera los 900 millones de euros en contratos con proveedores de EEUU, más de 800 millones en Texas</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-09/nabep-contratos-texas-venezuela-1hms-1svm_4480372/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-09/nabep-contratos-texas-venezuela-1hms-1svm_4480372/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:22:00 +0000</pubDate>
-      <description>Houston concentra casi toda la inversión, mientras 15 equipos de perforación se reacondicionan antes de viajar al occidente del país</description>
+      <title>Instituciones y asociaciones reivindican el papel de las empresas industriales españolas con presencia global</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-11/industria-espanola-competitividad-global-1hms-1svm_4482141/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-11/industria-espanola-competitividad-global-1hms-1svm_4482141/</guid>
+      <pubDate>Fri, 11 Dec 2026 09:46:00 +0000</pubDate>
+      <description>Adquisiciones, tecnología limpia y nuevas plantas impulsan la expansión exterior de tres cotizadas españolas en piscinas, acero inoxidable y medicamentos</description>
       <author>Servimedia</author>
-      <enclosure url="https://images.ecestaticos.com/WWewvfR5Tc1jyGNM3jjrdGQKSso=/0x0:2272x1516/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fbe2%2Fe87%2F48f%2Fbe2e8748ffacc0e573b0344f6ede07b3.jpg" type="image/jpeg" />
+      <enclosure url="https://images.ecestaticos.com/IGByZzHpEdCAPvttsr0gYmoHPcQ=/0x0:1200x672/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fc3c%2Fafe%2F7d6%2Fc3cafe7d65c6ded05922fc6daacdf3eb.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Arturo Medina sustituye a Víctor Guerrero como consejero delegado de Gigas</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-09/gigas-arturo-medina-consejero-delegado-1tps_4480543/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-09/gigas-arturo-medina-consejero-delegado-1tps_4480543/</guid>
-      <pubDate>Wed, 09 Dec 2026 10:32:00 +0000</pubDate>
-      <description>El nuevo responsable, con casi tres décadas de experiencia en telecomunicaciones y transformación empresarial, asumirá el cargo el 1 de diciembre de 2026</description>
+      <title>Las tarifas de Aena subirán un 0,45% en 2027 y la CNMC ajusta al alza el tráfico previsto</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-11/tarifas-aeroportuarias-cnmc-aena-2027-1tps_4482070/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-11/tarifas-aeroportuarias-cnmc-aena-2027-1tps_4482070/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:30:00 +0000</pubDate>
+      <description>El regulador fija un ingreso de 11,05 euros por viajero y aplica variaciones distintas según cada servicio durante el primer año del ciclo DORA III</description>
+      <author>EFE</author>
+      <enclosure url="https://images.ecestaticos.com/UVZKkCzJdgQt94ftxo5a80SHNnk=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F6c8%2F73a%2Fd86%2F6c873ad86a372e853fbdea8327c9425d.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Supermercados DIA refinancia su deuda hasta 2031 y recupera la capacidad para repartir dividendo</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-11/supermercados-dia-deuda-2031-repartir-dividendo_4482034/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-11/supermercados-dia-deuda-2031-repartir-dividendo_4482034/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:03:00 +0000</pubDate>
+      <description>La cadena de supermercados ha cerrado la operación con un grupo de entidades financieras formado por BBVA, Banco de Sabadell, Banco Santander, CaixaBank, Société Générale y Unicaja Banco</description>
       <author>Europa Press</author>
-    </item>
-    <item>
-      <title>Volkswagen quiere adelgazar su plantilla y ofrece 50.000 euros más al trabajador que se vaya</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-09/volkswagen-despidos-reestructuracion-empleados-alemania-1tps_4480535/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-09/volkswagen-despidos-reestructuracion-empleados-alemania-1tps_4480535/</guid>
-      <pubDate>Wed, 09 Dec 2026 10:25:00 +0000</pubDate>
-      <description>La prima baja a 25.000 euros para salidas posteriores, mientras el grupo eleva a 12.500 millones sus extraordinarios por Porsche y los problemas en China</description>
-      <author>EFE</author>
-      <enclosure url="https://images.ecestaticos.com/uW17u1hWPtnwTybZxc4WSp4BbXA=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F293%2F407%2F7c7%2F2934077c79d4e584579c67378bcaa622.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Airbnb abre la segunda convocatoria de su Compromiso Rural para impulsar nuevos proyectos en la España rural</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-09/airbnb-compromiso-rural-turismo-regenerativo-1hms-1svm_4480485/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-09/airbnb-compromiso-rural-turismo-regenerativo-1hms-1svm_4480485/</guid>
-      <pubDate>Wed, 09 Dec 2026 09:46:00 +0000</pubDate>
-      <description>Hasta dos territorios podrán recibir 1,7 millones de dólares cada uno para recuperar viviendas, negocios y patrimonio; las candidaturas se admiten hasta febrero de 2027</description>
-      <author>Servimedia</author>
-      <enclosure url="https://images.ecestaticos.com/j9Ft-bgPvLx5aiBER60g3HOaTts=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F8fa%2Ff50%2F4cc%2F8faf504cc549c14910cb61d4738aa91f.jpg" type="image/jpeg" />
+      <enclosure url="https://images.ecestaticos.com/bAOl_f8YnxX7K94nSMOuQJq_s_c=/0x0:827x615/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb00%2Fd86%2Fd6f%2Fb00d86d6f4d142bd46a0595ad2c634d8.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Premios 'Empresarios con raíces', en imágenes</title>
@@ -132,6 +142,68 @@
       <description>El consejero delegado de Vicky Foods comparte en El Arte de Crear una manera de hacer empresa donde las personas están siempre en el centro y donde el legado de su madre, sigue marcando el rumbo de una de las grandes compañías alimentación</description>
       <author>Sonia Pardo</author>
       <enclosure url="https://images.ecestaticos.com/nTOPoQ3Pd2z7skrQOrbzgiazDUw=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F53b%2F1bb%2F400%2F53b1bb400e83ceef0ec66222d563ad81.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Ford Valencia comienza a negociar un nuevo ERTE para la plantilla con el 80% del salario</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-09/ford-valencia-nuevo-erte_4480865/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-09/ford-valencia-nuevo-erte_4480865/</guid>
+      <pubDate>Wed, 09 Dec 2026 15:24:00 +0000</pubDate>
+      <description>Esta medida, que empezaría a aplicarse en 2027, afectará a unos 4.100 trabajadores de la planta de Almussafes (Valencia) y contempla inicialmente el 80% del salario</description>
+      <author>EFE</author>
+      <enclosure url="https://images.ecestaticos.com/2PtXHmgLG67b__r0Sx4C8THVRzs=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fdc7%2Fb8d%2Fd8d%2Fdc7b8dd8dc3e329591a74b3f2ed29246.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Starlite y Billboard consolidan su alianza con la segunda edición de No.1s en Madrid</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-09/billboard-starlite-madrid-1hms-1svm_4480732/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-09/billboard-starlite-madrid-1hms-1svm_4480732/</guid>
+      <pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
+      <description>Antonio Orozco, Niña Pastori y otros seis intérpretes ya forman parte del cartel, junto a compositores, productores y ejecutivos de la industria musical</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/6zubbp_IJPXSKXcgPGAIX-QJZBg=/0x0:2560x1706/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F541%2Ffc7%2F733%2F541fc773339cd7cb8464ed896b670f2d.jpeg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>El Valencia CF elige la oferta de Acciona para culminar la venta del suelo del viejo Mestalla por 170 millones</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-09/valencia-cf-adjudica-a-acciona-parcela-mestalla_4480623/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-09/valencia-cf-adjudica-a-acciona-parcela-mestalla_4480623/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:39:00 +0000</pubDate>
+      <description>El club de Peter Lim selecciona la oferta de los Entrecanales sobre la de Pryconsa-Atitlan con la intención "avanzar" y firmar la operación antes de fin de año</description>
+      <author>Víctor Romero. Valencia</author>
+      <enclosure url="https://images.ecestaticos.com/z9PTP51-yPIzFEqh_v6qN7GJvdI=/0x0:1584x876/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff15%2F982%2Ffe1%2Ff15982fe1d55d0aef710843f81824983.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>NABEP supera los 900 millones de euros en contratos con proveedores de EEUU, más de 800 millones en Texas</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-09/nabep-contratos-texas-venezuela-1hms-1svm_4480372/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-09/nabep-contratos-texas-venezuela-1hms-1svm_4480372/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:22:00 +0000</pubDate>
+      <description>Houston concentra casi toda la inversión, mientras 15 equipos de perforación se reacondicionan antes de viajar al occidente del país</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/WWewvfR5Tc1jyGNM3jjrdGQKSso=/0x0:2272x1516/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fbe2%2Fe87%2F48f%2Fbe2e8748ffacc0e573b0344f6ede07b3.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Arturo Medina sustituye a Víctor Guerrero como consejero delegado de Gigas</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-09/gigas-arturo-medina-consejero-delegado-1tps_4480543/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-09/gigas-arturo-medina-consejero-delegado-1tps_4480543/</guid>
+      <pubDate>Wed, 09 Dec 2026 10:32:00 +0000</pubDate>
+      <description>El nuevo responsable, con casi tres décadas de experiencia en telecomunicaciones y transformación empresarial, asumirá el cargo el 1 de diciembre de 2026</description>
+      <author>Europa Press</author>
+    </item>
+    <item>
+      <title>Volkswagen quiere adelgazar su plantilla y ofrece 50.000 euros más al trabajador que se vaya</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-09/volkswagen-despidos-reestructuracion-empleados-alemania-1tps_4480535/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-09/volkswagen-despidos-reestructuracion-empleados-alemania-1tps_4480535/</guid>
+      <pubDate>Wed, 09 Dec 2026 10:25:00 +0000</pubDate>
+      <description>La prima baja a 25.000 euros para salidas posteriores, mientras el grupo eleva a 12.500 millones sus extraordinarios por Porsche y los problemas en China</description>
+      <author>EFE</author>
+      <enclosure url="https://images.ecestaticos.com/uW17u1hWPtnwTybZxc4WSp4BbXA=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F293%2F407%2F7c7%2F2934077c79d4e584579c67378bcaa622.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Airbnb abre la segunda convocatoria de su Compromiso Rural para impulsar nuevos proyectos en la España rural</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-09/airbnb-compromiso-rural-turismo-regenerativo-1hms-1svm_4480485/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-09/airbnb-compromiso-rural-turismo-regenerativo-1hms-1svm_4480485/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:46:00 +0000</pubDate>
+      <description>Hasta dos territorios podrán recibir 1,7 millones de dólares cada uno para recuperar viviendas, negocios y patrimonio; las candidaturas se admiten hasta febrero de 2027</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/j9Ft-bgPvLx5aiBER60g3HOaTts=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F8fa%2Ff50%2F4cc%2F8faf504cc549c14910cb61d4738aa91f.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Ana Jaureguizar: "La belleza en España es una industria que aporta 19.000 millones cada año"</title>
