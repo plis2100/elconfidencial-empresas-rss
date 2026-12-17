@@ -5,9 +5,45 @@
     <link>https://www.elconfidencial.com/empresas/</link>
     <description>Todas las noticias de la sección Empresas de El Confidencial.</description>
     <language>es</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:43:01 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:56:04 +0100</lastBuildDate>
     <generator>GitHub Actions RSS Generator</generator>
     <ns0:link href="https://raw.githubusercontent.com/plis2100/elconfidencial-empresas-rss/main/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Stellantis niega "rotundamente" una ampliación de capital por los retrasos en pagos a proveedores</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-17/stellantis-retrasos-pagos-proveedores-liquidez-1hms_4486989/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-17/stellantis-retrasos-pagos-proveedores-liquidez-1hms_4486989/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:08:00 +0000</pubDate>
+      <description>El fabricante atribuye las demoras a negociaciones habituales, mientras varios suministradores esperan cobrar cantidades pendientes hasta 2027 y temen nuevas paradas fabriles</description>
+      <author>Europa Press</author>
+      <enclosure url="https://images.ecestaticos.com/xqiedZor-rsk2fiq1v4FNPEBE8A=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fe6b%2F11b%2Fd06%2Fe6b11bd06fb6be8273f76fe5bf67cc16.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Los accionistas de Mobico, matriz de Alsa, aprueban la opa de Cosmen y Asterion</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-17/accionistas-aprueban-opa-mobico-alsa-1hms_4486946/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-17/accionistas-aprueban-opa-mobico-alsa-1hms_4486946/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:25:00 +0000</pubDate>
+      <description>La transacción obtuvo respaldos del 85,43% y 92,52% en sendas votaciones, pero todavía necesita el visto bueno judicial y regulatorio</description>
+      <author>EFE</author>
+      <enclosure url="https://images.ecestaticos.com/CHJ7wRihvA4jyTZSJkBNJCl9Rtc=/0x0:640x427/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd00%2F8d9%2F7e5%2Fd008d97e53408ff0fc29e3f430f3eef1.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>FAMOSA inicia una nueva etapa empresarial con la incorporación de Superhisen Corporation como nuevo accionista mayoritario</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-17/famosa-superhisen-accionista-mayoritario-1hms-1svm_4486690/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-17/famosa-superhisen-accionista-mayoritario-1hms-1svm_4486690/</guid>
+      <pubDate>Thu, 17 Dec 2026 13:17:00 +0000</pubDate>
+      <description>La compañía juguetera reduce deuda y refuerza sus fondos propios tras la entrada de su proveedor histórico en el accionariado mayoritario</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/dYC68OLcodCI4gU4ujbgx08tfgw=/0x0:1200x1200/746x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb76%2Fffd%2Fef2%2Fb76ffdef2ea448cb05306913d66fb693.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Santander y BBVA reciben autorización del BCE para aplicar el 'compromiso danés'</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-17/santander-bbva-compromiso-danes-bce-1hms_4486604/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-17/santander-bbva-compromiso-danes-bce-1hms_4486604/</guid>
+      <pubDate>Thu, 17 Dec 2026 12:14:00 +0000</pubDate>
+      <description>El regulador europeo permitirá a ambas entidades mejorar el tratamiento prudencial de sus filiales aseguradoras y ganar flexibilidad para impulsar este negocio</description>
+      <author>Europa Press</author>
+      <enclosure url="https://images.ecestaticos.com/llaxkh4bqERTpbJzSMUTmNPm5SQ=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F15f%2F649%2Fabd%2F15f649abd416275b857dec9112b3c908.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Indra completa la venta del 100% de Minsait Business Consulting a Waterland Private Equity</title>
       <link>https://www.elconfidencial.com/empresas/2026-12-17/indra-vende-minsait-business-consulting-1hms_4486528/</link>
@@ -25,15 +61,6 @@
       <description>La compañía ofrece escapadas urbanas, culturales y de nieve desde Málaga, Sevilla y Barcelona, con 847 rutas y 61 estrenos en toda su red internacional</description>
       <author>Servimedia</author>
       <enclosure url="https://images.ecestaticos.com/A8zY3iLQkUTN2bY0APggvLmIjSg=/0x0:2272x1569/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fff5%2F5d2%2F33d%2Fff55d233d3372099b430e74abca62362.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>La Justicia condena a WiZink por cesión ilegal de trabajadores en un litigio que afecta a 119 empleados</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-17/wizink-justicia-cesion-ilegal-trabajadores-zelenza-1tps_4486469/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-17/wizink-justicia-cesion-ilegal-trabajadores-zelenza-1tps_4486469/</guid>
-      <pubDate>Thu, 17 Dec 2026 10:33:00 +0000</pubDate>
-      <description>La resolución  abre la vía para reclamar indemnizaciones, impugnar bajas o elegir compañía, aunque aún admite recurso ante el TSJ de Aragón</description>
-      <author>Europa Press</author>
-      <enclosure url="https://images.ecestaticos.com/5VmDjtyHmTrq7myAuiC8v8Nko_M=/0x0:593x296/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F646%2F69b%2Fd2b%2F64669bd2bbe8f3e71f9b25338b753914.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>El 'Financial Times' da la razón a Murtra y alerta de que el veto británico a la compra de Netomnia puede dejar a Reino Unido con una banda ancha más débil</title>
@@ -63,15 +90,6 @@
       <enclosure url="https://images.ecestaticos.com/N95WndUoPYcbN-XJV5xFZGE1QSA=/0x0:1200x750/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F0c2%2F056%2F992%2F0c2056992e182911ef22f636f1d76a8e.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Deoleo prevé su disolución y liquidación tras vender su negocio a Dcoop y Acesur</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-17/deoleo-disolucion-liquidacion-venta-dcoop-acesur-1tps_4486307/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-17/deoleo-disolucion-liquidacion-venta-dcoop-acesur-1tps_4486307/</guid>
-      <pubDate>Thu, 17 Dec 2026 08:22:00 +0000</pubDate>
-      <description>Tras vender su filial a Dcoop junto con Acesur, en una operación valorada en 520 millones, este grupo aceitero prepara su disolución junto al reparto del efectivo entre accionistas</description>
-      <author>Europa Press</author>
-      <enclosure url="https://images.ecestaticos.com/6BsZX4-yTeQyeq2lwua1foLkusg=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F5f8%2F4ad%2Fe12%2F5f84ade12848c01ad7bae58967d5c462.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>Ferrovial prevé un deterioro de unos 330 millones en el aeropuerto JFK de Nueva York</title>
       <link>https://www.elconfidencial.com/empresas/2026-12-17/ferrovial-deterioro-aeropuerto-terminal-jfk-1tps_4486293/</link>
       <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-17/ferrovial-deterioro-aeropuerto-terminal-jfk-1tps_4486293/</guid>
@@ -88,24 +106,6 @@
       <description>Bordados, iniciales y diseños a medida ganan terreno entre quienes buscan obsequios únicos, mientras las marcas refuerzan el vínculo con sus clientes y su fidelidad</description>
       <author>Servimedia</author>
       <enclosure url="https://images.ecestaticos.com/PxAnocK2DhtTg6HvPmdwCH7-AAc=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F1c7%2F202%2Fda7%2F1c7202da79d1fb71bdaed11bfcbabe17.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Qué lleva al capital extranjero a invertir en más de la mitad de los clubes de LALIGA</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-17/capital-extranjero-invertir-clubes-laliga-bra_4482371/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-17/capital-extranjero-invertir-clubes-laliga-bra_4482371/</guid>
-      <pubDate>Thu, 17 Dec 2026 04:00:00 +0000</pubDate>
-      <description>El control económico de LALIGA, la proyección global de la competición y su seguridad jurídica y financiera han atraído el interés de inversores internacionales por el fútbol profesional español</description>
-      <author>EC Brands</author>
-      <enclosure url="https://images.ecestaticos.com/tpsoFG9xBC4aKqWX8DyBOXOYpBg=/0x0:1200x900/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F466%2Ff0b%2Ff30%2F466f0bf30da8d9cf935c78334fd51d11.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Las seis claves para emprender que (casi) nadie te cuenta</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-17/claves-emprender-espana-empresarios-banco-sabadell-bra_4485432/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-17/claves-emprender-espana-empresarios-banco-sabadell-bra_4485432/</guid>
-      <pubDate>Thu, 17 Dec 2026 04:00:00 +0000</pubDate>
-      <description>Hay aprendizajes empresariales que no aparecen en ningún manual. Hemos reunido a más de una decena de emprendedores, empresarios y directivos españoles para que nos den las verdaderas claves</description>
-      <author>EC Brands</author>
-      <enclosure url="https://images.ecestaticos.com/wLLSPbInD2IuvZZLYZzsgTqX77s=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fa46%2F021%2Fa9a%2Fa46021a9a48c3646b518fd48fc12011a.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Premios 'Empresarios con raíces', en imágenes</title>
@@ -142,6 +142,42 @@
       <description>El fundador y presidente de Bodegas Familiares Matarromera se sienta en el sofá de El Arte de Crear para repasar casi cuatro décadas de aventura: del despacho de la Administración a la viña</description>
       <author>Sonia Pardo</author>
       <enclosure url="https://images.ecestaticos.com/dkcobG5JQ4VzrizqnvlpLj5CSRs=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fed8%2Fbe9%2Fbdf%2Fed8be9bdfae73a5fff4b93c31c8ffdd2.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>La Justicia condena a WiZink por cesión ilegal de trabajadores en un litigio que afecta a 119 empleados</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-17/wizink-justicia-cesion-ilegal-trabajadores-zelenza-1tps_4486469/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-17/wizink-justicia-cesion-ilegal-trabajadores-zelenza-1tps_4486469/</guid>
+      <pubDate>Thu, 17 Dec 2026 10:33:00 +0000</pubDate>
+      <description>La resolución  abre la vía para reclamar indemnizaciones, impugnar bajas o elegir compañía, aunque aún admite recurso ante el TSJ de Aragón</description>
+      <author>Europa Press</author>
+      <enclosure url="https://images.ecestaticos.com/5VmDjtyHmTrq7myAuiC8v8Nko_M=/0x0:593x296/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F646%2F69b%2Fd2b%2F64669bd2bbe8f3e71f9b25338b753914.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Deoleo prevé su disolución y liquidación tras vender su negocio a Dcoop y Acesur</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-17/deoleo-disolucion-liquidacion-venta-dcoop-acesur-1tps_4486307/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-17/deoleo-disolucion-liquidacion-venta-dcoop-acesur-1tps_4486307/</guid>
+      <pubDate>Thu, 17 Dec 2026 08:22:00 +0000</pubDate>
+      <description>Tras vender su filial a Dcoop junto con Acesur, en una operación valorada en 520 millones, este grupo aceitero prepara su disolución junto al reparto del efectivo entre accionistas</description>
+      <author>Europa Press</author>
+      <enclosure url="https://images.ecestaticos.com/6BsZX4-yTeQyeq2lwua1foLkusg=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F5f8%2F4ad%2Fe12%2F5f84ade12848c01ad7bae58967d5c462.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Qué lleva al capital extranjero a invertir en más de la mitad de los clubes de LALIGA</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-17/capital-extranjero-invertir-clubes-laliga-bra_4482371/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-17/capital-extranjero-invertir-clubes-laliga-bra_4482371/</guid>
+      <pubDate>Thu, 17 Dec 2026 04:00:00 +0000</pubDate>
+      <description>El control económico de LALIGA, la proyección global de la competición y su seguridad jurídica y financiera han atraído el interés de inversores internacionales por el fútbol profesional español</description>
+      <author>EC Brands</author>
+      <enclosure url="https://images.ecestaticos.com/tpsoFG9xBC4aKqWX8DyBOXOYpBg=/0x0:1200x900/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F466%2Ff0b%2Ff30%2F466f0bf30da8d9cf935c78334fd51d11.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Las seis claves para emprender que (casi) nadie te cuenta</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-17/claves-emprender-espana-empresarios-banco-sabadell-bra_4485432/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-17/claves-emprender-espana-empresarios-banco-sabadell-bra_4485432/</guid>
+      <pubDate>Thu, 17 Dec 2026 04:00:00 +0000</pubDate>
+      <description>Hay aprendizajes empresariales que no aparecen en ningún manual. Hemos reunido a más de una decena de emprendedores, empresarios y directivos españoles para que nos den las verdaderas claves</description>
+      <author>EC Brands</author>
+      <enclosure url="https://images.ecestaticos.com/wLLSPbInD2IuvZZLYZzsgTqX77s=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fa46%2F021%2Fa9a%2Fa46021a9a48c3646b518fd48fc12011a.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Bidafarma inaugura su nuevo centro de distribución farmacéutica en la localidad sevillana de Camas</title>
