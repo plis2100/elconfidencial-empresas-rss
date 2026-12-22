@@ -5,71 +5,80 @@
     <link>https://www.elconfidencial.com/empresas/</link>
     <description>Todas las noticias de la sección Empresas de El Confidencial.</description>
     <language>es</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:41:27 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:44:15 +0100</lastBuildDate>
     <generator>GitHub Actions RSS Generator</generator>
     <ns0:link href="https://raw.githubusercontent.com/plis2100/elconfidencial-empresas-rss/main/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Tubos Reunidos recibe dos ofertas, ambas solo por la planta de Trapagaran</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-21/tubos-reunidos-recibe-dos-ofertas_4489651/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-21/tubos-reunidos-recibe-dos-ofertas_4489651/</guid>
-      <pubDate>Mon, 21 Dec 2026 17:13:00 +0000</pubDate>
-      <description>Solo Tubacex ha autorizado al administrador concursal a hacer público que es uno de los dos ofertantes, mientras que el otro grupo interesado ha comunicado expresamente que prefiere mantenerse en el anonimato</description>
-      <author>EFE</author>
-      <enclosure url="https://images.ecestaticos.com/byOgapfwEnDDm7_sFlk_hAQhlIw=/0x0:2272x1514/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fc4b%2Fbab%2Ff21%2Fc4bbabf21d8354a3b2db3ee985cd1cf1.jpg" type="image/jpeg" />
+      <title>El Supremo descarta el daño moral y reduce a 41 millones la indemnización del Santander a Andrea Orcel</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-22/santander-orcel-supremo-indemnizacion-dano-moral_4491939/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-22/santander-orcel-supremo-indemnizacion-dano-moral_4491939/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:32:00 +0000</pubDate>
+      <description>El alto tribunal ha estimado parcialmente el recurso de casación del banco y reduce la indemnización. Orcel pidió inicialmente 112 millones, y la Audiencia Nacional, 43 millones</description>
+      <author>Ó. Giménez</author>
+      <enclosure url="https://images.ecestaticos.com/YamcKBcEMrAIzsGTx9zTQ7nWjsU=/0x0:2272x1516/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F025%2F0d8%2Fd12%2F0250d8d124931cdb4df8d41f1280825d.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>La OCDE elige a Iberdrola como ejemplo de aplicación de la IA</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-21/iberdrola-inteligencia-artificial-compliance-ocde-1hms-1svm_4489190/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-21/iberdrola-inteligencia-artificial-compliance-ocde-1hms-1svm_4489190/</guid>
-      <pubDate>Mon, 21 Dec 2026 12:06:00 +0000</pubDate>
-      <description>Su herramienta analiza 18.000 entidades al año y permite completar 5.000 revisiones, con las decisiones finales reservadas a especialistas</description>
-      <author>Servimedia</author>
-      <enclosure url="https://images.ecestaticos.com/Zx7bSzo-iGp5KqD6II-IpzuoTnc=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fad4%2Fac4%2Fb6a%2Fad4ac4b6ad04a59e0f90b5fe5e1ce9cd.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Botín aprovecha la volatilidad en bolsa de la banca para comprar 200.000 acciones de Santander</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-21/ana-botin-compra-acciones-santander-ciberataque-redsys-1tps_4489197/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-21/ana-botin-compra-acciones-santander-ciberataque-redsys-1tps_4489197/</guid>
-      <pubDate>Mon, 21 Dec 2026 11:51:00 +0000</pubDate>
-      <description>La compra de la presidenta ejecutiva de la entidad se realizó en la Bolsa de Madrid (XMAD), a través de su sociedad Bafimary y se dividió en cinco tramos</description>
+      <title>Gestamp nombra como nueva consejera delegada a Patricia Riberas</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-22/gestamp-patricia-riberas-consejera-delegada-1hms_4491468/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-22/gestamp-patricia-riberas-consejera-delegada-1hms_4491468/</guid>
+      <pubDate>Tue, 22 Dec 2026 11:37:00 +0000</pubDate>
+      <description>El relevo se hará efectivo el 1 de enero de 2027, mientras el actual presidente mantendrá funciones institucionales y apoyo a la estrategia a largo plazo</description>
       <author>Europa Press</author>
-      <enclosure url="https://images.ecestaticos.com/OY0Phzty0_1rcFnxYzZh0Cb0fWI=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fc4d%2F68f%2F0a3%2Fc4d68f0a3e9d4506b300a406dc9d009d.jpg" type="image/jpeg" />
+      <enclosure url="https://images.ecestaticos.com/pGyo-WU9PoyfgiO5fJ2jIFz4I6M=/0x0:2000x1334/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F335%2Ffab%2F098%2F335fab098ef4fb412794478cfc4f8b08.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>La justicia permite operar a Alquiler Seguro y ordena a Consumo retirar publicidad de la sanción</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-21/tsjm-suspende-sancion-alquiler-seguro-1hms_4489167/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-21/tsjm-suspende-sancion-alquiler-seguro-1hms_4489167/</guid>
-      <pubDate>Mon, 21 Dec 2026 11:36:00 +0000</pubDate>
-      <description>La empresa podrá mantener contratos, comercializar productos y exigir estudios de solvencia mientras se revisa un expediente por supuestas prácticas abusivas</description>
-      <author>EFE</author>
-      <enclosure url="https://images.ecestaticos.com/LYAR2lXXinkOLGVNgxSZyE9P6Xw=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F268%2F6d8%2F302%2F2686d83026b7ef408178598f8e8d5e00.jpg" type="image/jpeg" />
+      <title>Mapfre mueve su cúpula: da más peso al director financiero y cambia de CEO en España</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-22/mapfre-consejo-directiva-ceo-iberia-cambios_4491325/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-22/mapfre-consejo-directiva-ceo-iberia-cambios_4491325/</guid>
+      <pubDate>Tue, 22 Dec 2026 11:21:00 +0000</pubDate>
+      <description>Cambios importantes en la cúpula de Mapfre. La aseguradora presidida por Antonio Huertas ha realizado varios cambios aprovechando la próxima jubilación de José Manuel Inchausti</description>
+      <author>Óscar Giménez</author>
+      <enclosure url="https://images.ecestaticos.com/ZjU6D5f9Q-laNW5xxDVG4sw5tAQ=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F6d5%2F970%2F872%2F6d5970872c115f12b2591305c82b5fd0.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>El fondo americano Solum firma su segunda compra agro en España con la valenciana Projar y de la mano de Atitlan</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-21/fondo-solum-compra-projar-con-atitlan_4489124/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-21/fondo-solum-compra-projar-con-atitlan_4489124/</guid>
-      <pubDate>Mon, 21 Dec 2026 11:04:00 +0000</pubDate>
-      <description>La gestora estadounidense, especializada en inversiones agroalimentarias, se alía con la división agrícola de Atitlan para impulsar el crecimiento internacional de un productor de sustratos y soluciones de cultivo</description>
-      <author>Víctor Romero. Valencia</author>
-      <enclosure url="https://images.ecestaticos.com/ofkmHI80UPMW3rEjjvtQIUc9_ag=/0x0:958x826/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fece%2F21d%2F7ec%2Fece21d7ec7288a0c746c064c4f18f85b.jpg" type="image/jpeg" />
+      <title>El Gobierno en funciones aprueba las reglas para poner en marcha el mercado de capacidad eléctrico</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-22/gobierno-aprueba-las-reglas-electricidad_4491273/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-22/gobierno-aprueba-las-reglas-electricidad_4491273/</guid>
+      <pubDate>Tue, 22 Dec 2026 11:14:00 +0000</pubDate>
+      <description>Red Eléctrica fijará entre 438 y 876 horas de estrés para requerir disponibilidad a las plantas</description>
+      <author>Europa Press</author>
+      <enclosure url="https://images.ecestaticos.com/WQBMuChZoVSW-ecle6IOgreCBdA=/0x0:2272x1514/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F40d%2F8ef%2Fdca%2F40d8efdcaabe70d099ec7ac15fb7d6bc.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Trump recurrió a Alejandro Betancourt cuando las grandes petroleras se negaron a invertir en Venezuela, según 'The New York Times'</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-21/acuerdo-petrolero-trump-venezuela-betancourt-1hms-1svm_4488910/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-21/acuerdo-petrolero-trump-venezuela-betancourt-1hms-1svm_4488910/</guid>
-      <pubDate>Mon, 21 Dec 2026 08:29:00 +0000</pubDate>
-      <description>El pacto concede a Washington una opción sobre el 35% de una firma con 17 yacimientos y cerca de una quinta parte de las reservas nacionales</description>
+      <title>La CEO de Commerzbank y otros tres directivos ofrecen su dimisión tras tomar el control UniCredit</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-22/unicredit-control-commerzbank-transicion-directiva-1tps_4489960/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-22/unicredit-control-commerzbank-transicion-directiva-1tps_4489960/</guid>
+      <pubDate>Tue, 22 Dec 2026 08:25:00 +0000</pubDate>
+      <description>Cuatro altos cargos ofrecen dejar sus puestos para facilitar el relevo impulsado por el grupo italiano tras la junta extraordinaria del 4 de febrero</description>
+      <author>Europa Press</author>
+      <enclosure url="https://images.ecestaticos.com/cvWP-_Su1lx4PcbFxVj4vd_jTX8=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F664%2F724%2Ff38%2F664724f380eee4ba0203862696777c4f.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Orange ha subido un 129% en tres años el precio de sus conductos de fibra en Francia, según el regulador francés</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-22/orange-precio-conductos-fibra-francia-1hms-1svm_4489847/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-22/orange-precio-conductos-fibra-francia-1hms-1svm_4489847/</guid>
+      <pubDate>Tue, 22 Dec 2026 07:24:00 +0000</pubDate>
+      <description>El regulador galo avaló el incremento, que eleva de 0,610 a 1,395 euros mensuales el acceso de otras compañías a la red desde marzo de 2026</description>
       <author>Servimedia</author>
-      <enclosure url="https://images.ecestaticos.com/-EP6xeJq3xRuLZENIV7RsUxuNx0=/0x0:2272x1516/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F63e%2F2ce%2F8c0%2F63e2ce8c09fbc6031a1ae3fb59d92ad0.jpg" type="image/jpeg" />
+      <enclosure url="https://images.ecestaticos.com/Zmmk1jrCZalyAgAxx37fUFTHWck=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fa95%2F1e9%2F033%2Fa951e9033f845bae69dd4e812408c4e3.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>CaixaBank compra a BNP el negocio de Cetelem en Portugal por 620 M</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-21/caixabank-compra-cetelem-portugal-1hms_4488866/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-21/caixabank-compra-cetelem-portugal-1hms_4488866/</guid>
-      <pubDate>Mon, 21 Dec 2026 07:36:00 +0000</pubDate>
-      <description>El acuerdo con BNP Paribas, sujeto a autorización europea, triplicará la cuota lusa hasta el 12% y prevé aportar 70 millones de beneficio neto en 2028</description>
-      <author>C. R.</author>
-      <enclosure url="https://images.ecestaticos.com/bEEBPZOEBMAq1DwM6m-3bdMq_40=/0x0:2272x1510/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F092%2Feb5%2F102%2F092eb51024275d8655e0f696f560f736.jpg" type="image/jpeg" />
+      <title>La nube que cubre tu ciudad (incluso cuando hace sol): así recurres a ella en tu día a día</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-22/nube-amazon-web-services-ciudad-empresas-bra_4486355/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-22/nube-amazon-web-services-ciudad-empresas-bra_4486355/</guid>
+      <pubDate>Tue, 22 Dec 2026 04:00:00 +0000</pubDate>
+      <description>Quizá no lo hayas pensado, pero la mayor parte de los servicios y productos que usas a diario funcionan en la nube. Te lo mostramos en esta ciudad interactiva</description>
+      <author>EC Brands</author>
+      <enclosure url="https://images.ecestaticos.com/8s31lk4qda3g4mDQH2f-qTZDM6E=/0x0:1200x1200/746x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F9bf%2Fadd%2F300%2F9bfadd300388d50453c76d6e55ce1908.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Viviendas que recuperan su vida y oficios que perduran: el punto de partida para revitalizar los pueblos</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-22/viviendas-recuperan-vida-oficios-bra_4485787/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-22/viviendas-recuperan-vida-oficios-bra_4485787/</guid>
+      <pubDate>Tue, 22 Dec 2026 04:00:00 +0000</pubDate>
+      <description>Tras las primeras iniciativas, el Compromiso Rural de Airbnb abre su segunda convocatoria para sumar hasta dos nuevos territorios con proyectos de turismo regenerativo y descentralizado</description>
+      <author>EC Brands</author>
+      <enclosure url="https://images.ecestaticos.com/hyVGqMhMtGVB6pGgv9Bfac7GLSc=/0x0:1200x900/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F5e4%2Fa03%2F007%2F5e4a03007e11be2bcb9879a061303376.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>XXI edición de los 'Premios CECA de Obra Social y Educación Financiera', en imágenes</title>
@@ -133,6 +142,69 @@
       <description>El director general de Mantequerías Arias pasa por El Arte de Crear y resume su forma de dirigir en una idea sencilla: una empresa vale lo que vale su gente</description>
       <author>Sonia Pardo</author>
       <enclosure url="https://images.ecestaticos.com/bZlpeu4-_ZDjB0nSWAfEnbKotII=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fcff%2F758%2F8e7%2Fcff7588e7ba61cfb8e99f9f556f88e1d.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Tubos Reunidos recibe dos ofertas, ambas solo por la planta de Trapagaran</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-21/tubos-reunidos-recibe-dos-ofertas_4489651/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-21/tubos-reunidos-recibe-dos-ofertas_4489651/</guid>
+      <pubDate>Mon, 21 Dec 2026 17:13:00 +0000</pubDate>
+      <description>Solo Tubacex ha autorizado al administrador concursal a hacer público que es uno de los dos ofertantes, mientras que el otro grupo interesado ha comunicado expresamente que prefiere mantenerse en el anonimato</description>
+      <author>EFE</author>
+      <enclosure url="https://images.ecestaticos.com/byOgapfwEnDDm7_sFlk_hAQhlIw=/0x0:2272x1514/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fc4b%2Fbab%2Ff21%2Fc4bbabf21d8354a3b2db3ee985cd1cf1.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>La OCDE elige a Iberdrola como ejemplo de aplicación de la IA</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-21/iberdrola-inteligencia-artificial-compliance-ocde-1hms-1svm_4489190/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-21/iberdrola-inteligencia-artificial-compliance-ocde-1hms-1svm_4489190/</guid>
+      <pubDate>Mon, 21 Dec 2026 12:06:00 +0000</pubDate>
+      <description>Su herramienta analiza 18.000 entidades al año y permite completar 5.000 revisiones, con las decisiones finales reservadas a especialistas</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/Zx7bSzo-iGp5KqD6II-IpzuoTnc=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fad4%2Fac4%2Fb6a%2Fad4ac4b6ad04a59e0f90b5fe5e1ce9cd.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Botín aprovecha la volatilidad en bolsa de la banca para comprar 200.000 acciones de Santander</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-21/ana-botin-compra-acciones-santander-ciberataque-redsys-1tps_4489197/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-21/ana-botin-compra-acciones-santander-ciberataque-redsys-1tps_4489197/</guid>
+      <pubDate>Mon, 21 Dec 2026 11:51:00 +0000</pubDate>
+      <description>La compra de la presidenta ejecutiva de la entidad se realizó en la Bolsa de Madrid (XMAD), a través de su sociedad Bafimary y se dividió en cinco tramos</description>
+      <author>Europa Press</author>
+      <enclosure url="https://images.ecestaticos.com/OY0Phzty0_1rcFnxYzZh0Cb0fWI=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fc4d%2F68f%2F0a3%2Fc4d68f0a3e9d4506b300a406dc9d009d.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>La justicia permite operar a Alquiler Seguro y ordena a Consumo retirar publicidad de la sanción</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-21/tsjm-suspende-sancion-alquiler-seguro-1hms_4489167/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-21/tsjm-suspende-sancion-alquiler-seguro-1hms_4489167/</guid>
+      <pubDate>Mon, 21 Dec 2026 11:36:00 +0000</pubDate>
+      <description>La empresa podrá mantener contratos, comercializar productos y exigir estudios de solvencia mientras se revisa un expediente por supuestas prácticas abusivas</description>
+      <author>EFE</author>
+      <enclosure url="https://images.ecestaticos.com/LYAR2lXXinkOLGVNgxSZyE9P6Xw=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F268%2F6d8%2F302%2F2686d83026b7ef408178598f8e8d5e00.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>El fondo americano Solum firma su segunda compra agro en España con la valenciana Projar y de la mano de Atitlan</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-21/fondo-solum-compra-projar-con-atitlan_4489124/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-21/fondo-solum-compra-projar-con-atitlan_4489124/</guid>
+      <pubDate>Mon, 21 Dec 2026 11:04:00 +0000</pubDate>
+      <description>La gestora estadounidense, especializada en inversiones agroalimentarias, se alía con la división agrícola de Atitlan para impulsar el crecimiento internacional de un productor de sustratos y soluciones de cultivo</description>
+      <author>Víctor Romero. Valencia</author>
+      <enclosure url="https://images.ecestaticos.com/ofkmHI80UPMW3rEjjvtQIUc9_ag=/0x0:958x826/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fece%2F21d%2F7ec%2Fece21d7ec7288a0c746c064c4f18f85b.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Trump recurrió a Alejandro Betancourt cuando las grandes petroleras se negaron a invertir en Venezuela, según 'The New York Times'</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-21/acuerdo-petrolero-trump-venezuela-betancourt-1hms-1svm_4488910/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-21/acuerdo-petrolero-trump-venezuela-betancourt-1hms-1svm_4488910/</guid>
+      <pubDate>Mon, 21 Dec 2026 08:29:00 +0000</pubDate>
+      <description>El pacto concede a Washington una opción sobre el 35% de una firma con 17 yacimientos y cerca de una quinta parte de las reservas nacionales</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/-EP6xeJq3xRuLZENIV7RsUxuNx0=/0x0:2272x1516/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F63e%2F2ce%2F8c0%2F63e2ce8c09fbc6031a1ae3fb59d92ad0.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>CaixaBank compra a BNP el negocio de Cetelem en Portugal por 620 M</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-21/caixabank-compra-cetelem-portugal-1hms_4488866/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-21/caixabank-compra-cetelem-portugal-1hms_4488866/</guid>
+      <pubDate>Mon, 21 Dec 2026 07:36:00 +0000</pubDate>
+      <description>El acuerdo con BNP Paribas, sujeto a autorización europea, triplicará la cuota lusa hasta el 12% y prevé aportar 70 millones de beneficio neto en 2028</description>
+      <author>C. R.</author>
+      <enclosure url="https://images.ecestaticos.com/bEEBPZOEBMAq1DwM6m-3bdMq_40=/0x0:2272x1510/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F092%2Feb5%2F102%2F092eb51024275d8655e0f696f560f736.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Rafael Juan: "Con el éxito siempre deseas alcanzarlo y luego te das cuenta de que es efímero"</title>
