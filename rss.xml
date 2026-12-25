@@ -5,9 +5,18 @@
     <link>https://www.elconfidencial.com/empresas/</link>
     <description>Todas las noticias de la sección Empresas de El Confidencial.</description>
     <language>es</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:16:37 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:50:31 +0100</lastBuildDate>
     <generator>GitHub Actions RSS Generator</generator>
     <ns0:link href="https://raw.githubusercontent.com/plis2100/elconfidencial-empresas-rss/main/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>La plantilla de Veolia se involucra en iniciativas sociales para ayudar a sus comunidades</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-25/veolia-reacondicionamiento-juguetes-voluntariado-1hms-1svm_4494018/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-25/veolia-reacondicionamiento-juguetes-voluntariado-1hms-1svm_4494018/</guid>
+      <pubDate>Fri, 25 Dec 2026 13:46:00 +0000</pubDate>
+      <description>Más de 30 personas colaboradoras prepararon donaciones en Barcelona, una acción que une apoyo a la infancia, consumo responsable y reducción de residuos</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/cVue-rri6kiGtKCO2UHRBNN_rf0=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F73f%2F408%2F687%2F73f4086872cd15f20d8f3a862efb055f.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Ikea informa de un incidente de ciberseguridad que expone los nombres y correos de sus clientes</title>
       <link>https://www.elconfidencial.com/empresas/2026-12-25/ikea-brecha-datos-clientes-2024-1tps_4493951/</link>
@@ -72,15 +81,6 @@
       <enclosure url="https://images.ecestaticos.com/lR6TLGqHOmp_DPRDQHIv2CdCfCU=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F8fa%2F0d7%2F8ae%2F8fa0d78aec8c24905573e7706209c2f7.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>DomusVi, distinguida por la Asociación Española de Consumidores en los II Premios Consumidores de España</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-23/domusvi-premios-consumidores-espana-1hms-1svm_4493295/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-23/domusvi-premios-consumidores-espana-1hms-1svm_4493295/</guid>
-      <pubDate>Wed, 23 Dec 2026 14:10:00 +0000</pubDate>
-      <description>El reconocimiento destaca su modelo de atención centrada en la persona, basado en respetar preferencias, autonomía y participación en los cuidados</description>
-      <author>Servimedia</author>
-      <enclosure url="https://images.ecestaticos.com/nTueh7xcJyaZRMnMTDP28ZUwGP0=/0x0:1200x800/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F0d9%2Fc4a%2Fbc2%2F0d9c4abc25d0d23b160d9f53e4728279.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>XXI edición de los 'Premios CECA de Obra Social y Educación Financiera', en imágenes</title>
       <link>https://www.elconfidencial.com/empresas/2026-12-18/premios-obra-social-ceca-educacion-financiera-bra_4486232/</link>
       <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-18/premios-obra-social-ceca-educacion-financiera-bra_4486232/</guid>
@@ -142,6 +142,15 @@
       <description>El director general de Mantequerías Arias pasa por El Arte de Crear y resume su forma de dirigir en una idea sencilla: una empresa vale lo que vale su gente</description>
       <author>Sonia Pardo</author>
       <enclosure url="https://images.ecestaticos.com/bZlpeu4-_ZDjB0nSWAfEnbKotII=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fcff%2F758%2F8e7%2Fcff7588e7ba61cfb8e99f9f556f88e1d.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>DomusVi, distinguida por la Asociación Española de Consumidores en los II Premios Consumidores de España</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-23/domusvi-premios-consumidores-espana-1hms-1svm_4493295/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-23/domusvi-premios-consumidores-espana-1hms-1svm_4493295/</guid>
+      <pubDate>Wed, 23 Dec 2026 14:10:00 +0000</pubDate>
+      <description>El reconocimiento destaca su modelo de atención centrada en la persona, basado en respetar preferencias, autonomía y participación en los cuidados</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/nTueh7xcJyaZRMnMTDP28ZUwGP0=/0x0:1200x800/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F0d9%2Fc4a%2Fbc2%2F0d9c4abc25d0d23b160d9f53e4728279.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>La jueza de Tubos Reunidos dicta que la deuda con la SEPI es subordinada</title>
