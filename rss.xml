@@ -5,9 +5,18 @@
     <link>https://www.elconfidencial.com/empresas/</link>
     <description>Todas las noticias de la sección Empresas de El Confidencial.</description>
     <language>es</language>
-    <lastBuildDate>Thu, 24 Dec 2026 20:32:21 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:16:37 +0100</lastBuildDate>
     <generator>GitHub Actions RSS Generator</generator>
     <ns0:link href="https://raw.githubusercontent.com/plis2100/elconfidencial-empresas-rss/main/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ikea informa de un incidente de ciberseguridad que expone los nombres y correos de sus clientes</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-25/ikea-brecha-datos-clientes-2024-1tps_4493951/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-25/ikea-brecha-datos-clientes-2024-1tps_4493951/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:28:00 +0000</pubDate>
+      <description>El proveedor de valoraciones ya ha reforzado sus defensas mientras expertos analizan la posible exposición de nombres, correos y referencias de pedidos</description>
+      <author>Europa Press</author>
+      <enclosure url="https://images.ecestaticos.com/Kr2bh1LeW_w9aJ8BfXTywnZqISw=/0x0:2272x1578/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F37d%2F422%2F0bc%2F37d4220bcba5f00209157778a8dcb4af.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Imperial Brands está dispuesto a recomendar la última oferta de compra de Altria y Japan Tobacco</title>
       <link>https://www.elconfidencial.com/empresas/2026-12-24/imperial-brands-oferta-altria-japan-tobacco-1hms_4493713/</link>
@@ -72,15 +81,6 @@
       <enclosure url="https://images.ecestaticos.com/nTueh7xcJyaZRMnMTDP28ZUwGP0=/0x0:1200x800/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F0d9%2Fc4a%2Fbc2%2F0d9c4abc25d0d23b160d9f53e4728279.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>La jueza de Tubos Reunidos dicta que la deuda con la SEPI es subordinada</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-23/tubos-reunidos-deuda-sepi-1hms_4493145/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-23/tubos-reunidos-deuda-sepi-1hms_4493145/</guid>
-      <pubDate>Wed, 23 Dec 2026 11:45:00 +0000</pubDate>
-      <description>El organismo estatal quedaría relegado al final del orden de cobro si la empresa acaba liquidada, mientras dos aspirantes rechazan asumir esos 150 millones</description>
-      <author>EFE</author>
-      <enclosure url="https://images.ecestaticos.com/Si77Sg4UAGdtdnSomUv3ETh2OFo=/0x0:2272x1543/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fc3a%2F019%2Ff0e%2Fc3a019f0e0cface345b67810e6a5f4e5.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>XXI edición de los 'Premios CECA de Obra Social y Educación Financiera', en imágenes</title>
       <link>https://www.elconfidencial.com/empresas/2026-12-18/premios-obra-social-ceca-educacion-financiera-bra_4486232/</link>
       <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-18/premios-obra-social-ceca-educacion-financiera-bra_4486232/</guid>
@@ -142,6 +142,15 @@
       <description>El director general de Mantequerías Arias pasa por El Arte de Crear y resume su forma de dirigir en una idea sencilla: una empresa vale lo que vale su gente</description>
       <author>Sonia Pardo</author>
       <enclosure url="https://images.ecestaticos.com/bZlpeu4-_ZDjB0nSWAfEnbKotII=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fcff%2F758%2F8e7%2Fcff7588e7ba61cfb8e99f9f556f88e1d.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>La jueza de Tubos Reunidos dicta que la deuda con la SEPI es subordinada</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-23/tubos-reunidos-deuda-sepi-1hms_4493145/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-23/tubos-reunidos-deuda-sepi-1hms_4493145/</guid>
+      <pubDate>Wed, 23 Dec 2026 11:45:00 +0000</pubDate>
+      <description>El organismo estatal quedaría relegado al final del orden de cobro si la empresa acaba liquidada, mientras dos aspirantes rechazan asumir esos 150 millones</description>
+      <author>EFE</author>
+      <enclosure url="https://images.ecestaticos.com/Si77Sg4UAGdtdnSomUv3ETh2OFo=/0x0:2272x1543/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fc3a%2F019%2Ff0e%2Fc3a019f0e0cface345b67810e6a5f4e5.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>El valor de la cartera de la SEPI en empresas cotizadas marca máximos con 15.324 millones</title>
