@@ -1,6 +1,7 @@
-import html
 import os
 import sys
+import time
+import urllib.error
 import urllib.request
 from datetime import datetime
 from email.utils import format_datetime, parsedate_to_datetime
@@ -17,12 +18,14 @@ ARCHIVO_RSS = Path("rss.xml")
 MAX_ARTICULOS = 1500
 ZONA_HORARIA = ZoneInfo("Europe/Madrid")
 
+INTENTOS_DESCARGA = 4
+TIMEOUT_DESCARGA = 60
+PAUSAS_REINTENTOS = (10, 20, 40)
+
 
 def dentro_del_horario():
-    """
-    Los lanzamientos manuales siempre se ejecutan.
-    Los automáticos solamente entre las 07:00 y las 22:59,
-    de lunes a sábado, hora española.
+    """Los lanzamientos manuales siempre se ejecutan.
+    Los automáticos, lunes a sábado, de 07:00 a 22:59 (hora española).
     """
     evento = os.environ.get("GITHUB_EVENT_NAME", "")
 
@@ -31,7 +34,6 @@ def dentro_del_horario():
 
     ahora = datetime.now(ZONA_HORARIA)
 
-    # Monday=0 ... Sunday=6
     if ahora.weekday() == 6:
         print("Domingo: no se actualiza el RSS.")
         return False
@@ -58,24 +60,82 @@ def descargar_feed():
         "Cache-Control": "no-cache",
     }
 
-    solicitud = urllib.request.Request(URL_ORIGEN, headers=cabeceras)
+    ultimo_error = None
 
-    with urllib.request.urlopen(solicitud, timeout=40) as respuesta:
-        contenido = respuesta.read()
+    for intento in range(1, INTENTOS_DESCARGA + 1):
+        try:
+            print(f"Descargando RSS oficial: intento {intento}/{INTENTOS_DESCARGA}",
+                  flush=True)
+            solicitud = urllib.request.Request(URL_ORIGEN, headers=cabeceras)
 
-    if not contenido:
-        raise RuntimeError("El feed oficial se descargó vacío.")
+            with urllib.request.urlopen(solicitud, timeout=TIMEOUT_DESCARGA) as respuesta:
+                contenido = respuesta.read()
+                tipo = respuesta.headers.get("Content-Type", "desconocido")
+                estado_http = respuesta.status
 
-    feed = feedparser.parse(contenido)
+            print(f"HTTP {estado_http}; Content-Type: {tipo}; "
+                  f"{len(contenido)} bytes", flush=True)
 
-    if feed.bozo and not feed.entries:
-        raise RuntimeError(f"No se pudo interpretar el feed: {feed.bozo_exception}")
+            if not contenido.strip():
+                raise RuntimeError("El feed oficial se descargó vacío.")
 
-    if not feed.entries:
-        raise RuntimeError("El feed oficial no contiene noticias.")
+            inicio = contenido.lstrip(b"\xef\xbb\xbf \r\n\t")[:500].lower()
+            if inicio.startswith(b"<!doctype html") or inicio.startswith(b"<html"):
+                raise RuntimeError(
+                    "El servidor devolvió una página HTML en lugar de un RSS."
+                )
 
-    print(f"Noticias descargadas del feed oficial: {len(feed.entries)}")
-    return feed.entries
+            feed = feedparser.parse(contenido)
+
+            if not feed.entries:
+                if feed.bozo:
+                    raise RuntimeError(
+                        f"No se pudo interpretar el feed: {feed.bozo_exception}"
+                    )
+                raise RuntimeError("El feed oficial no contiene noticias.")
+
+            if not feed.get("version"):
+                raise RuntimeError("La respuesta no se reconoce como RSS o Atom.")
+
+            entradas = [
+                entrada for entrada in feed.entries
+                if entrada.get("title") and entrada.get("link")
+            ]
+
+            if not entradas:
+                raise RuntimeError("No hay noticias con título y enlace válidos.")
+
+            if feed.bozo:
+                print(
+                    "AVISO: XML imperfecto; se recuperaron noticias válidas. "
+                    f"Detalle: {feed.bozo_exception}", flush=True
+                )
+
+            print(f"Noticias descargadas del feed oficial: {len(entradas)}")
+            return entradas
+
+        except urllib.error.HTTPError as error:
+            ultimo_error = error
+            print(f"AVISO: error HTTP {error.code} ({error.reason})", flush=True)
+            # No insistir si el origen deniega el acceso, limita las peticiones
+            # o indica un error de cliente que no se resuelve con reintentos.
+            if 400 <= error.code < 500 and error.code != 408:
+                break
+
+        except (urllib.error.URLError, TimeoutError, OSError, RuntimeError) as error:
+            ultimo_error = error
+            print(f"AVISO: intento {intento} fallido: {error}", flush=True)
+
+        if intento < INTENTOS_DESCARGA:
+            espera = PAUSAS_REINTENTOS[intento - 1]
+            print(f"Reintentando en {espera} segundos...", flush=True)
+            time.sleep(espera)
+
+    raise RuntimeError(
+        "No ha sido posible obtener noticias válidas de El Confidencial. "
+        "Se conserva rss.xml sin modificaciones. "
+        f"Último error: {ultimo_error}"
+    ) from ultimo_error
 
 
 def fecha_rss(entrada):
@@ -158,10 +218,11 @@ def convertir_entrada(entrada):
         or titulo
     )
 
+    contenidos = entrada.get("content") or [{}]
     descripcion = limpiar_texto(
         entrada.get("summary")
         or entrada.get("description")
-        or entrada.get("content", [{}])[0].get("value", "")
+        or contenidos[0].get("value", "")
     )
 
     autor = limpiar_texto(
@@ -330,11 +391,16 @@ def crear_rss(articulos):
     arbol = ET.ElementTree(rss)
     ET.indent(arbol, space="  ")
 
-    arbol.write(
-        ARCHIVO_RSS,
-        encoding="utf-8",
-        xml_declaration=True,
-    )
+    # Escribir primero en un archivo temporal y validar el XML.
+    # Así un fallo de escritura no destruye el RSS que ya sigue Feedly.
+    temporal = ARCHIVO_RSS.with_name(ARCHIVO_RSS.name + ".tmp")
+    try:
+        arbol.write(temporal, encoding="utf-8", xml_declaration=True)
+        ET.parse(temporal)
+        temporal.replace(ARCHIVO_RSS)
+    finally:
+        if temporal.exists():
+            temporal.unlink()
 
 
 def main():
