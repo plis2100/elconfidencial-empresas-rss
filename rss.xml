@@ -5,9 +5,18 @@
     <link>https://www.elconfidencial.com/empresas/</link>
     <description>Todas las noticias de la sección Empresas de El Confidencial.</description>
     <language>es</language>
-    <lastBuildDate>Fri, 25 Dec 2026 19:50:31 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:43:21 +0100</lastBuildDate>
     <generator>GitHub Actions RSS Generator</generator>
     <ns0:link href="https://raw.githubusercontent.com/plis2100/elconfidencial-empresas-rss/main/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Países Bajos prohíbe a Meta vender sus gafas inteligentes en el país tras varias demandas</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-26/meta-gafas-inteligentes-privacidad-paises-bajos-1tps_4493982/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-26/meta-gafas-inteligentes-privacidad-paises-bajos-1tps_4493982/</guid>
+      <pubDate>Sat, 26 Dec 2026 04:00:00 +0000</pubDate>
+      <description>La resolución cautelar protege a terceros frente a capturas identificables y fija multas de hasta 10 millones; la compañía anuncia que recurrirá</description>
+      <author>Europa Press</author>
+      <enclosure url="https://images.ecestaticos.com/dwGFiqU6upaeBmEHZbED2cjdDBc=/0x0:2272x1514/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F9f8%2Fc94%2F084%2F9f8c940842b1060c006d66b0f5a41a0a.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>La plantilla de Veolia se involucra en iniciativas sociales para ayudar a sus comunidades</title>
       <link>https://www.elconfidencial.com/empresas/2026-12-25/veolia-reacondicionamiento-juguetes-voluntariado-1hms-1svm_4494018/</link>
@@ -61,24 +70,6 @@
       <description>La automovilística nipona reacciona al alza tras conocerse propuestas de colaboración, mientras prepara despidos, cierres fabriles y afronta nuevas pérdidas</description>
       <author>EFE</author>
       <enclosure url="https://images.ecestaticos.com/YGepPBd6zwGJfMqfsWv7bQRHCoY=/0x0:2272x1532/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F1e1%2F31e%2F4a8%2F1e131e4a883d300919ed67825a0959c2.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Santander lanza la oferta de canje de 1.700 millones por el 10% de su filial en Brasil</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-23/santander-oferta-canje-santander-brasil-1hms_4493419/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-23/santander-oferta-canje-santander-brasil-1hms_4493419/</guid>
-      <pubDate>Wed, 23 Dec 2026 15:45:00 +0000</pubDate>
-      <description>El grupo pretende adquirir el 10% restante de su filial brasileña mediante nuevos títulos, con un proceso abierto hasta el 28 de enero y ampliable otro mes</description>
-      <author>EFE</author>
-      <enclosure url="https://images.ecestaticos.com/63djQODoPX9Ki5XQ7x2Tt5p7rs0=/0x0:2272x1558/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F4c5%2F5e1%2Fe67%2F4c55e1e679bc103721aa545781ecc0c3.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Telefónica prepara una ofensiva judicial contra el regulador británico tras vetar la compra de Netomnia</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-23/nexfibre-recurso-cma-compra-netomnia-1hms_4493333/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-23/nexfibre-recurso-cma-compra-netomnia-1hms_4493333/</guid>
-      <pubDate>Wed, 23 Dec 2026 14:49:00 +0000</pubDate>
-      <description>La compañía dispone hasta el 11 de enero para impugnar el veto británico, que frustró una red de fibra para ocho millones de hogares y 3.500 millones en inversiones</description>
-      <author>Europa Press</author>
-      <enclosure url="https://images.ecestaticos.com/lR6TLGqHOmp_DPRDQHIv2CdCfCU=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F8fa%2F0d7%2F8ae%2F8fa0d78aec8c24905573e7706209c2f7.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>XXI edición de los 'Premios CECA de Obra Social y Educación Financiera', en imágenes</title>
@@ -142,6 +133,33 @@
       <description>El director general de Mantequerías Arias pasa por El Arte de Crear y resume su forma de dirigir en una idea sencilla: una empresa vale lo que vale su gente</description>
       <author>Sonia Pardo</author>
       <enclosure url="https://images.ecestaticos.com/bZlpeu4-_ZDjB0nSWAfEnbKotII=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fcff%2F758%2F8e7%2Fcff7588e7ba61cfb8e99f9f556f88e1d.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Rafael Juan: "Con el éxito siempre deseas alcanzarlo y luego te das cuenta de que es efímero"</title>
+      <link>https://www.elconfidencial.com/empresas/2026-05-26/el-arte-de-crear-vicky-foods-rafael-juan-bra_4360871/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-05-26/el-arte-de-crear-vicky-foods-rafael-juan-bra_4360871/</guid>
+      <pubDate>Tue, 26 May 2026 03:00:00 +0000</pubDate>
+      <description>El consejero delegado de Vicky Foods comparte en El Arte de Crear una manera de hacer empresa donde las personas están siempre en el centro y donde el legado de su madre, sigue marcando el rumbo de una de las grandes compañías alimentación</description>
+      <author>Sonia Pardo</author>
+      <enclosure url="https://images.ecestaticos.com/nTOPoQ3Pd2z7skrQOrbzgiazDUw=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F53b%2F1bb%2F400%2F53b1bb400e83ceef0ec66222d563ad81.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Santander lanza la oferta de canje de 1.700 millones por el 10% de su filial en Brasil</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-23/santander-oferta-canje-santander-brasil-1hms_4493419/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-23/santander-oferta-canje-santander-brasil-1hms_4493419/</guid>
+      <pubDate>Wed, 23 Dec 2026 15:45:00 +0000</pubDate>
+      <description>El grupo pretende adquirir el 10% restante de su filial brasileña mediante nuevos títulos, con un proceso abierto hasta el 28 de enero y ampliable otro mes</description>
+      <author>EFE</author>
+      <enclosure url="https://images.ecestaticos.com/63djQODoPX9Ki5XQ7x2Tt5p7rs0=/0x0:2272x1558/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F4c5%2F5e1%2Fe67%2F4c55e1e679bc103721aa545781ecc0c3.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Telefónica prepara una ofensiva judicial contra el regulador británico tras vetar la compra de Netomnia</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-23/nexfibre-recurso-cma-compra-netomnia-1hms_4493333/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-23/nexfibre-recurso-cma-compra-netomnia-1hms_4493333/</guid>
+      <pubDate>Wed, 23 Dec 2026 14:49:00 +0000</pubDate>
+      <description>La compañía dispone hasta el 11 de enero para impugnar el veto británico, que frustró una red de fibra para ocho millones de hogares y 3.500 millones en inversiones</description>
+      <author>Europa Press</author>
+      <enclosure url="https://images.ecestaticos.com/lR6TLGqHOmp_DPRDQHIv2CdCfCU=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F8fa%2F0d7%2F8ae%2F8fa0d78aec8c24905573e7706209c2f7.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>DomusVi, distinguida por la Asociación Española de Consumidores en los II Premios Consumidores de España</title>
@@ -358,15 +376,6 @@
       <description>El acuerdo con BNP Paribas, sujeto a autorización europea, triplicará la cuota lusa hasta el 12% y prevé aportar 70 millones de beneficio neto en 2028</description>
       <author>C. R.</author>
       <enclosure url="https://images.ecestaticos.com/bEEBPZOEBMAq1DwM6m-3bdMq_40=/0x0:2272x1510/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F092%2Feb5%2F102%2F092eb51024275d8655e0f696f560f736.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Rafael Juan: "Con el éxito siempre deseas alcanzarlo y luego te das cuenta de que es efímero"</title>
-      <link>https://www.elconfidencial.com/empresas/2026-05-26/el-arte-de-crear-vicky-foods-rafael-juan-bra_4360871/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-05-26/el-arte-de-crear-vicky-foods-rafael-juan-bra_4360871/</guid>
-      <pubDate>Tue, 26 May 2026 03:00:00 +0000</pubDate>
-      <description>El consejero delegado de Vicky Foods comparte en El Arte de Crear una manera de hacer empresa donde las personas están siempre en el centro y donde el legado de su madre, sigue marcando el rumbo de una de las grandes compañías alimentación</description>
-      <author>Sonia Pardo</author>
-      <enclosure url="https://images.ecestaticos.com/nTOPoQ3Pd2z7skrQOrbzgiazDUw=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F53b%2F1bb%2F400%2F53b1bb400e83ceef0ec66222d563ad81.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Ana Jaureguizar: "La belleza en España es una industria que aporta 19.000 millones cada año"</title>
