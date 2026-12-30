@@ -5,9 +5,18 @@
     <link>https://www.elconfidencial.com/empresas/</link>
     <description>Todas las noticias de la sección Empresas de El Confidencial.</description>
     <language>es</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:52:55 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:16:17 +0100</lastBuildDate>
     <generator>GitHub Actions RSS Generator</generator>
     <ns0:link href="https://raw.githubusercontent.com/plis2100/elconfidencial-empresas-rss/main/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Enagás cierra la compra de un 18% de Teréga a EDF por 311 M y eleva participación al 49,5%</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-30/enagas-aumenta-participacion-terega-1hms_4496458/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-30/enagas-aumenta-participacion-terega-1hms_4496458/</guid>
+      <pubDate>Wed, 30 Dec 2026 15:04:00 +0000</pubDate>
+      <description>El movimiento refuerza los vínculos energéticos entre España y Francia y mantiene intacta la independencia operativa de la firma gala</description>
+      <author>Europa Press</author>
+      <enclosure url="https://images.ecestaticos.com/bmlmZJtMt3xrxo2liXdnuQywuD0=/0x0:2272x1452/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F446%2F48c%2Fb2d%2F44648cb2df59876870ce641b573d9310.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Reuters sitúa a NABEP, la petrolera de Alejandro Betancourt, como pieza central de la política de EEUU en Venezuela</title>
       <link>https://www.elconfidencial.com/empresas/2026-12-30/acuerdo-petrolero-venezuela-betancourt-nabep-1hms-1svm_4496076/</link>
@@ -54,7 +63,7 @@
       <enclosure url="https://images.ecestaticos.com/cGrxFkMzfe3hSFH2IHPUfB6sGfE=/0x0:1200x900/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F3ea%2F393%2F9e9%2F3ea3939e962f83888be90720b76eb418.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>El CEO de Kering (Gucci) llama "enfermos" a sus grandes clientes y la acción cae a mínimos de 10 años</title>
+      <title>El CEO de Kering (Gucci) se disculpa tras llamar "enfermos" a sus grandes clientes y la acción cae a mínimos de 10 años</title>
       <link>https://www.elconfidencial.com/empresas/2026-12-30/el-ceo-de-kering-gucci-llama_4496199/</link>
       <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-30/el-ceo-de-kering-gucci-llama_4496199/</guid>
       <pubDate>Wed, 30 Dec 2026 10:27:00 +0000</pubDate>
@@ -99,24 +108,6 @@
       <enclosure url="https://images.ecestaticos.com/tV0p8qzJUzYckATqmNaTPS17GFk=/0x0:2272x1383/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F23a%2F96b%2Faaa%2F23a96baaad08bd93a457c01ef581f18a.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Cox se suma al reto del rally Dakar 2027 con el Aston Martin AMR Dreadnought by Prodrive</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-29/cox-fernando-alonso-rally-dakar-1hms-1svm_4495591/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-29/cox-fernando-alonso-rally-dakar-1hms-1svm_4495591/</guid>
-      <pubDate>Tue, 29 Dec 2026 12:41:00 +0000</pubDate>
-      <description>El recorrido atravesará Portugal, Andalucía y Marruecos, con una parada en Agadir junto a una desaladora que abastece a dos millones de personas</description>
-      <author>Servimedia</author>
-      <enclosure url="https://images.ecestaticos.com/s_ndWpbQ4O45-GDFa0XmNtTjU6k=/0x0:1200x674/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fe19%2Fa99%2F321%2Fe19a993213ec40b61084fd98500d738c.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>El Supremo rechaza el recurso de Telefónica contra los ajustes de la CNMC por el fútbol</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-29/supremo-rechaza-recurso-telefonica-futbol-1hms_4495587/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-29/supremo-rechaza-recurso-telefonica-futbol-1hms_4495587/</guid>
-      <pubDate>Tue, 29 Dec 2026 12:10:00 +0000</pubDate>
-      <description>La compañía deberá revisar los importes cobrados a rivales por sus canales futbolísticos y devolver posibles excesos, cifrados en 25 millones de euros</description>
-      <author>EFE</author>
-      <enclosure url="https://images.ecestaticos.com/5ed_S1UcwbX6VrhLhVAVvHb4BOQ=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F66a%2F9ad%2Fbc5%2F66a9adbc5b0e348d0fa27e46100ae2da.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>XXI edición de los 'Premios CECA de Obra Social y Educación Financiera', en imágenes</title>
       <link>https://www.elconfidencial.com/empresas/2026-12-18/premios-obra-social-ceca-educacion-financiera-bra_4486232/</link>
       <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-18/premios-obra-social-ceca-educacion-financiera-bra_4486232/</guid>
@@ -142,6 +133,33 @@
       <description>Madrid ha acogido este foro, en el que se han reunido líderes y representantes del sector energético para arrojar luz sobre la ruta que debemos seguir en España y Europa</description>
       <author>Fotografía: J. del Río</author>
       <enclosure url="https://images.ecestaticos.com/w2r1xlnALHSV6xitnNSbYQGlUF0=/0x0:1920x1281/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fa94%2F93c%2Fea7%2Fa9493cea774861ee611bf3b11650af5b.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>José Ignacio Goirigolzarri: "La banca es un negocio de confianza; sin ella, un banco desaparece"</title>
+      <link>https://www.elconfidencial.com/empresas/2026-06-30/el-arte-de-crear-banca-jose-ignacio-goirigolzarri-bra_4380167/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-06-30/el-arte-de-crear-banca-jose-ignacio-goirigolzarri-bra_4380167/</guid>
+      <pubDate>Tue, 30 Jun 2026 03:00:00 +0000</pubDate>
+      <description>El presidente de Fad Juventud se une a El Arte de Crear para repasar casi cinco décadas en la primera línea de la banca española y una forma de entender el liderazgo en la que las personas, los principios y el ejemplo van siempre por delante</description>
+      <author>Sonia Pardo</author>
+      <enclosure url="https://images.ecestaticos.com/xf__Xb8oaS2YQgprj7xAJk_C-iI=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F2d4%2Fc99%2Faea%2F2d4c99aea86656c31f76d98aece310f4.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Cox se suma al reto del rally Dakar 2027 con el Aston Martin AMR Dreadnought by Prodrive</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-29/cox-fernando-alonso-rally-dakar-1hms-1svm_4495591/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-29/cox-fernando-alonso-rally-dakar-1hms-1svm_4495591/</guid>
+      <pubDate>Tue, 29 Dec 2026 12:41:00 +0000</pubDate>
+      <description>El recorrido atravesará Portugal, Andalucía y Marruecos, con una parada en Agadir junto a una desaladora que abastece a dos millones de personas</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/s_ndWpbQ4O45-GDFa0XmNtTjU6k=/0x0:1200x674/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fe19%2Fa99%2F321%2Fe19a993213ec40b61084fd98500d738c.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>El Supremo rechaza el recurso de Telefónica contra los ajustes de la CNMC por el fútbol</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-29/supremo-rechaza-recurso-telefonica-futbol-1hms_4495587/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-29/supremo-rechaza-recurso-telefonica-futbol-1hms_4495587/</guid>
+      <pubDate>Tue, 29 Dec 2026 12:10:00 +0000</pubDate>
+      <description>La compañía deberá revisar los importes cobrados a rivales por sus canales futbolísticos y devolver posibles excesos, cifrados en 25 millones de euros</description>
+      <author>EFE</author>
+      <enclosure url="https://images.ecestaticos.com/5ed_S1UcwbX6VrhLhVAVvHb4BOQ=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F66a%2F9ad%2Fbc5%2F66a9adbc5b0e348d0fa27e46100ae2da.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Air Nostrum anticipa un nuevo pago de 12 millones a la SEPI y avanza en la reducción de su deuda</title>
@@ -214,15 +232,6 @@
       <description>Un volumen reúne 90 obras y un ensayo de Michel Pastoureau para explorar la evolución simbólica de esta tonalidad, con fondos del Museo del Prado</description>
       <author>Servimedia</author>
       <enclosure url="https://images.ecestaticos.com/qh6O064nzyeRV5sXABXdxGxCHAU=/0x0:1200x900/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd36%2F389%2F74a%2Fd3638974a8bf149882986e94cb115111.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>José Ignacio Goirigolzarri: "La banca es un negocio de confianza; sin ella, un banco desaparece"</title>
-      <link>https://www.elconfidencial.com/empresas/2026-06-30/el-arte-de-crear-banca-jose-ignacio-goirigolzarri-bra_4380167/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-06-30/el-arte-de-crear-banca-jose-ignacio-goirigolzarri-bra_4380167/</guid>
-      <pubDate>Tue, 30 Jun 2026 03:00:00 +0000</pubDate>
-      <description>El presidente de Fad Juventud se une a El Arte de Crear para repasar casi cinco décadas en la primera línea de la banca española y una forma de entender el liderazgo en la que las personas, los principios y el ejemplo van siempre por delante</description>
-      <author>Sonia Pardo</author>
-      <enclosure url="https://images.ecestaticos.com/xf__Xb8oaS2YQgprj7xAJk_C-iI=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F2d4%2Fc99%2Faea%2F2d4c99aea86656c31f76d98aece310f4.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>El CEO de Ericsson coincide con Murtra: Europa necesita telecos con más escala para competir con los gigantes del satélite</title>
