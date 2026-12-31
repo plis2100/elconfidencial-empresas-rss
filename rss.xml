@@ -5,9 +5,45 @@
     <link>https://www.elconfidencial.com/empresas/</link>
     <description>Todas las noticias de la sección Empresas de El Confidencial.</description>
     <language>es</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:16:17 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:10:13 +0100</lastBuildDate>
     <generator>GitHub Actions RSS Generator</generator>
     <ns0:link href="https://raw.githubusercontent.com/plis2100/elconfidencial-empresas-rss/main/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Anthropic sufrió un intento de hackeo fallido esta semana en plena ola de ciberataques</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-31/anthropic-ataque-informatico-seguridad-ia-1hms_4496809/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-31/anthropic-ataque-informatico-seguridad-ia-1hms_4496809/</guid>
+      <pubDate>Thu, 31 Dec 2026 10:48:00 +0000</pubDate>
+      <description>La compañía reforzará sus controles y abogará por una respuesta coordinada del sector antes de que su máximo responsable declare ante legisladores estadounidenses</description>
+      <author>EFE</author>
+      <enclosure url="https://images.ecestaticos.com/48mclqa87HFyZFaX_0qKH14EMpI=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb32%2F7a2%2F338%2Fb327a233887cc5b841f27befce52ec21.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Santander ajustará el canje de su opa por su filial en Brasil tras el reparto de intereses aprobado</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-31/santander-ajusta-canje-opa-brasil-1hms_4496765/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-31/santander-ajusta-canje-opa-brasil-1hms_4496765/</guid>
+      <pubDate>Thu, 31 Dec 2026 08:43:00 +0000</pubDate>
+      <description>La revisión se calculará el 11 de enero tras una retribución a los accionistas, mientras el plazo para acudir a la operación vencerá el día 28</description>
+      <author>Europa Press</author>
+      <enclosure url="https://images.ecestaticos.com/t0WJ-wGhe0pzb8PqsmomisnNoBM=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F1b2%2F73a%2F0bc%2F1b273a0bc694b5592a25446eacffe773.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Los espacios físicos ya saben qué quieren sus visitantes gracias a la tecnología de ELEVA AI</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-31/eleva-ai-agentes-centros-comerciales-1hms-1svm_4496741/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-31/eleva-ai-agentes-centros-comerciales-1hms-1svm_4496741/</guid>
+      <pubDate>Thu, 31 Dec 2026 08:10:00 +0000</pubDate>
+      <description>La compañía ya opera en siete países y prepara su llegada a más de 22 complejos y dos aeropuertos, tras captar 500.000 euros en su primera ronda</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/SSTrZWk6I5uXAb5RZtJwXgiDgEI=/0x0:1200x675/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F6de%2Faf4%2Fa01%2F6deaf4a0180deecdff37b2f97ffd9b85.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>El ocio nocturno prevé facturar 219 millones en Nochevieja con casi cuatro de cada diez locales al completo</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-31/ocio-nocturno-nochevieja-2026-previsiones_4495470/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-31/ocio-nocturno-nochevieja-2026-previsiones_4495470/</guid>
+      <pubDate>Thu, 31 Dec 2026 04:00:00 +0000</pubDate>
+      <description>El público asegura su plaza con 20 días de margen, la entrada anticipada ronda los 30 euros y casi la mitad de quienes salen supera los 30 años. Además, cuatro comunidades no fijan límite horario general en el interior</description>
+      <author>José Medrano</author>
+      <enclosure url="https://images.ecestaticos.com/090Otjwq_2iGHC6jkoNvEbs7N7M=/0x0:1024x576/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F4f3%2Fa10%2F6d0%2F4f3a106d0b6fa180177a889e61187721.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Enagás cierra la compra de un 18% de Teréga a EDF por 311 M y eleva participación al 49,5%</title>
       <link>https://www.elconfidencial.com/empresas/2026-12-30/enagas-aumenta-participacion-terega-1hms_4496458/</link>
@@ -67,7 +103,7 @@
       <link>https://www.elconfidencial.com/empresas/2026-12-30/el-ceo-de-kering-gucci-llama_4496199/</link>
       <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-30/el-ceo-de-kering-gucci-llama_4496199/</guid>
       <pubDate>Wed, 30 Dec 2026 10:27:00 +0000</pubDate>
-      <description>Luca de Meo ha llamado a algunos de los clientes que más dinero gastan "locos" y "vacas a las que hay que ordeñar", en un video grabado durante una reunión con empleados que ahora se ha vuelto viral en rrss</description>
+      <description>Luca de Meo ha llamado a algunos de los clientes que más dinero gastan "locos" y "vacas a las que hay que ordeñar", en un vídeo grabado durante una reunión con empleados que ahora se ha vuelto viral en rrss</description>
       <author>El Confidencial</author>
       <enclosure url="https://images.ecestaticos.com/BFg60JQ7Rqy-jdRDkUxdLoU4F3U=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F3eb%2F173%2Fa62%2F3eb173a62fba6f740f8a5dd0a66c2e12.jpg" type="image/jpeg" />
     </item>
@@ -79,33 +115,6 @@
       <description>El fabricante surcoreano asumirá el control total de la filial de baterías en Indiana, mientras ambas compañías mantienen su alianza para explorar nuevos proyectos industriales</description>
       <author>EFE</author>
       <enclosure url="https://images.ecestaticos.com/mLLWjO20bvuQ_3LS8NsrKOLwCBQ=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd75%2F3ec%2Febc%2Fd753ecebcee3ed08f555dc147d152249.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Audax firma un contrato de financiación de 13 millones para una planta fotovoltaica en Toledo</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-30/audax-financiacion-planta-fotovoltaica-recas-1hms_4496116/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-30/audax-financiacion-planta-fotovoltaica-recas-1hms_4496116/</guid>
-      <pubDate>Wed, 30 Dec 2026 09:13:00 +0000</pubDate>
-      <description>La instalación de Recas contará con 50,14 MWp y abastecerá a 24.100 hogares desde 2028, dentro del plan renovable de la compañía</description>
-      <author>Europa Press</author>
-      <enclosure url="https://images.ecestaticos.com/LDqgQuU88XCW4vvEcTnfhT1Vg-4=/0x0:2272x1514/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F1c0%2Fc05%2Fe54%2F1c0c05e543e3b0668fbf92eb7f58c6fa.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>L'Abarset propone despedir el año en plena montaña</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-30/abarset-nochevieja-musica-andorra-1hms-1svm_4496083/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-30/abarset-nochevieja-musica-andorra-1hms-1svm_4496083/</guid>
-      <pubDate>Wed, 30 Dec 2026 08:50:00 +0000</pubDate>
-      <description>El recinto de El Tarter estrenará Travesura el 30 de diciembre, con Anthony Godfather al frente de una sesión de après-ski y propuestas gastronómicas</description>
-      <author>Servimedia</author>
-      <enclosure url="https://images.ecestaticos.com/a7jyPVRwIOxaI6QYvLefZLNRqaE=/0x0:1200x675/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fa53%2F251%2F379%2Fa532513790a9b9c425dbd749fd6ea6ac.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>La saudí Kingdom Holding vende casi 2.000 millones en acciones de Telefónica, Uber y Meta</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-29/kingdom-holding-venta-participaciones-telefonica-1hms_4495632/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-29/kingdom-holding-venta-participaciones-telefonica-1hms_4495632/</guid>
-      <pubDate>Tue, 29 Dec 2026 13:12:00 +0000</pubDate>
-      <description>La operación afecta a tecnológicas, bancos, mineras y plataformas de movilidad, dentro de una estrategia para liberar recursos y destinarlos a nuevas oportunidades</description>
-      <author>Europa Press</author>
-      <enclosure url="https://images.ecestaticos.com/tV0p8qzJUzYckATqmNaTPS17GFk=/0x0:2272x1383/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F23a%2F96b%2Faaa%2F23a96baaad08bd93a457c01ef581f18a.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>XXI edición de los 'Premios CECA de Obra Social y Educación Financiera', en imágenes</title>
@@ -133,6 +142,33 @@
       <description>Madrid ha acogido este foro, en el que se han reunido líderes y representantes del sector energético para arrojar luz sobre la ruta que debemos seguir en España y Europa</description>
       <author>Fotografía: J. del Río</author>
       <enclosure url="https://images.ecestaticos.com/w2r1xlnALHSV6xitnNSbYQGlUF0=/0x0:1920x1281/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fa94%2F93c%2Fea7%2Fa9493cea774861ee611bf3b11650af5b.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Audax firma un contrato de financiación de 13 millones para una planta fotovoltaica en Toledo</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-30/audax-financiacion-planta-fotovoltaica-recas-1hms_4496116/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-30/audax-financiacion-planta-fotovoltaica-recas-1hms_4496116/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:13:00 +0000</pubDate>
+      <description>La instalación de Recas contará con 50,14 MWp y abastecerá a 24.100 hogares desde 2028, dentro del plan renovable de la compañía</description>
+      <author>Europa Press</author>
+      <enclosure url="https://images.ecestaticos.com/LDqgQuU88XCW4vvEcTnfhT1Vg-4=/0x0:2272x1514/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F1c0%2Fc05%2Fe54%2F1c0c05e543e3b0668fbf92eb7f58c6fa.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>L'Abarset propone despedir el año en plena montaña</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-30/abarset-nochevieja-musica-andorra-1hms-1svm_4496083/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-30/abarset-nochevieja-musica-andorra-1hms-1svm_4496083/</guid>
+      <pubDate>Wed, 30 Dec 2026 08:50:00 +0000</pubDate>
+      <description>El recinto de El Tarter estrenará Travesura el 30 de diciembre, con Anthony Godfather al frente de una sesión de après-ski y propuestas gastronómicas</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/a7jyPVRwIOxaI6QYvLefZLNRqaE=/0x0:1200x675/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fa53%2F251%2F379%2Fa532513790a9b9c425dbd749fd6ea6ac.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>La saudí Kingdom Holding vende casi 2.000 millones en acciones de Telefónica, Uber y Meta</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-29/kingdom-holding-venta-participaciones-telefonica-1hms_4495632/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-29/kingdom-holding-venta-participaciones-telefonica-1hms_4495632/</guid>
+      <pubDate>Tue, 29 Dec 2026 13:12:00 +0000</pubDate>
+      <description>La operación afecta a tecnológicas, bancos, mineras y plataformas de movilidad, dentro de una estrategia para liberar recursos y destinarlos a nuevas oportunidades</description>
+      <author>Europa Press</author>
+      <enclosure url="https://images.ecestaticos.com/tV0p8qzJUzYckATqmNaTPS17GFk=/0x0:2272x1383/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F23a%2F96b%2Faaa%2F23a96baaad08bd93a457c01ef581f18a.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>José Ignacio Goirigolzarri: "La banca es un negocio de confianza; sin ella, un banco desaparece"</title>
