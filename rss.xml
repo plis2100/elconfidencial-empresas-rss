@@ -5,7 +5,7 @@
     <link>https://www.elconfidencial.com/empresas/</link>
     <description>Todas las noticias de la sección Empresas de El Confidencial.</description>
     <language>es</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:33:32 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:42:54 +0100</lastBuildDate>
     <generator>GitHub Actions RSS Generator</generator>
     <ns0:link href="https://raw.githubusercontent.com/plis2100/elconfidencial-empresas-rss/main/rss.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -81,24 +81,6 @@
       <enclosure url="https://images.ecestaticos.com/K6559OmdIymyQMCHmqJ9LYnOk6M=/0x0:1200x675/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F665%2Fe64%2Fea6%2F665e64ea6d4f278b7a954febcab779c4.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Las cotizadas españolas despiden 2026 con una decena de relevos al frente de sus cúpulas ejecutivas</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-30/nombramientos-consejeros-delegados-bolsa-espanola-1hms-1svm_4496132/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-30/nombramientos-consejeros-delegados-bolsa-espanola-1hms-1svm_4496132/</guid>
-      <pubDate>Wed, 30 Dec 2026 11:22:00 +0000</pubDate>
-      <description>La renovación afecta a banca, energía, industria y turismo, con perfiles internos y fichajes externos; Neinor Homes y Dominion culminarán sus relevos en 2027</description>
-      <author>Servimedia</author>
-      <enclosure url="https://images.ecestaticos.com/V7jR4vt6mSUaQA3fie2Ppzpvbgo=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ffdc%2F42a%2F951%2Ffdc42a95163d0d66089e1c307817f772.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>La industria de defensa atrae en 2026 a empresas españolas de automoción, energía y textil</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-30/industria-defensa-empresas-automocion-1hms-1svm_4496147/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-30/industria-defensa-empresas-automocion-1hms-1svm_4496147/</guid>
-      <pubDate>Wed, 30 Dec 2026 11:19:00 +0000</pubDate>
-      <description>El Gobierno ha establecido contactos con Ford para evaluar el posible aprovechamiento de la capacidad industrial de su planta de Almussafes (Valencia) en futuros programas militares</description>
-      <author>Servimedia</author>
-      <enclosure url="https://images.ecestaticos.com/cGrxFkMzfe3hSFH2IHPUfB6sGfE=/0x0:1200x900/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F3ea%2F393%2F9e9%2F3ea3939e962f83888be90720b76eb418.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>El CEO de Kering (Gucci) se disculpa tras llamar "enfermos" a sus grandes clientes y la acción cae a mínimos de 10 años</title>
       <link>https://www.elconfidencial.com/empresas/2026-12-30/el-ceo-de-kering-gucci-llama_4496199/</link>
       <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-30/el-ceo-de-kering-gucci-llama_4496199/</guid>
@@ -106,15 +88,6 @@
       <description>Luca de Meo ha llamado a algunos de los clientes que más dinero gastan "locos" y "vacas a las que hay que ordeñar", en un vídeo grabado durante una reunión con empleados que ahora se ha vuelto viral en rrss</description>
       <author>El Confidencial</author>
       <enclosure url="https://images.ecestaticos.com/BFg60JQ7Rqy-jdRDkUxdLoU4F3U=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F3eb%2F173%2Fa62%2F3eb173a62fba6f740f8a5dd0a66c2e12.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Stellantis cede a Samsung SDI su 49% en la filial común de baterías StarPlus Energy</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-30/stellantis-samsung-sdi-starplus-energy-baterias-1hms_4496117/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-30/stellantis-samsung-sdi-starplus-energy-baterias-1hms_4496117/</guid>
-      <pubDate>Wed, 30 Dec 2026 09:15:00 +0000</pubDate>
-      <description>El fabricante surcoreano asumirá el control total de la filial de baterías en Indiana, mientras ambas compañías mantienen su alianza para explorar nuevos proyectos industriales</description>
-      <author>EFE</author>
-      <enclosure url="https://images.ecestaticos.com/mLLWjO20bvuQ_3LS8NsrKOLwCBQ=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd75%2F3ec%2Febc%2Fd753ecebcee3ed08f555dc147d152249.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>XXI edición de los 'Premios CECA de Obra Social y Educación Financiera', en imágenes</title>
@@ -144,6 +117,60 @@
       <enclosure url="https://images.ecestaticos.com/w2r1xlnALHSV6xitnNSbYQGlUF0=/0x0:1920x1281/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fa94%2F93c%2Fea7%2Fa9493cea774861ee611bf3b11650af5b.jpg" type="image/jpeg" />
     </item>
     <item>
+      <title>José Ignacio Goirigolzarri: "La banca es un negocio de confianza; sin ella, un banco desaparece"</title>
+      <link>https://www.elconfidencial.com/empresas/2026-06-30/el-arte-de-crear-banca-jose-ignacio-goirigolzarri-bra_4380167/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-06-30/el-arte-de-crear-banca-jose-ignacio-goirigolzarri-bra_4380167/</guid>
+      <pubDate>Tue, 30 Jun 2026 03:00:00 +0000</pubDate>
+      <description>El presidente de Fad Juventud se une a El Arte de Crear para repasar casi cinco décadas en la primera línea de la banca española y una forma de entender el liderazgo en la que las personas, los principios y el ejemplo van siempre por delante</description>
+      <author>Sonia Pardo</author>
+      <enclosure url="https://images.ecestaticos.com/xf__Xb8oaS2YQgprj7xAJk_C-iI=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F2d4%2Fc99%2Faea%2F2d4c99aea86656c31f76d98aece310f4.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Carlos Moro: "El éxito es efímero: es estar cada día avanzando, mejorando y trabajando por un mundo mejor"</title>
+      <link>https://www.elconfidencial.com/empresas/2026-06-16/el-arte-de-crear-bodega-matarromera-carlos-moro-bra_4372812/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-06-16/el-arte-de-crear-bodega-matarromera-carlos-moro-bra_4372812/</guid>
+      <pubDate>Tue, 16 Jun 2026 03:00:00 +0000</pubDate>
+      <description>El fundador y presidente de Bodegas Familiares Matarromera se sienta en el sofá de El Arte de Crear para repasar casi cuatro décadas de aventura: del despacho de la Administración a la viña</description>
+      <author>Sonia Pardo</author>
+      <enclosure url="https://images.ecestaticos.com/dkcobG5JQ4VzrizqnvlpLj5CSRs=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fed8%2Fbe9%2Fbdf%2Fed8be9bdfae73a5fff4b93c31c8ffdd2.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Laura Erra: "Todo empezó con una pregunta: ¿y si hacemos la leche sin la vaca?"</title>
+      <link>https://www.elconfidencial.com/empresas/2026-06-09/el-arte-de-crear-liquats-vegetals-laura-erra-bra_4369079/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-06-09/el-arte-de-crear-liquats-vegetals-laura-erra-bra_4369079/</guid>
+      <pubDate>Tue, 09 Jun 2026 03:00:00 +0000</pubDate>
+      <description>La directora general de Liquats Vegetals (YOSOY) repasa en El Arte de Crear décadas de historia, su expansión en Europa y una forma de dirigir que pone el cuidado de las personas en el centro</description>
+      <author>Sonia Pardo</author>
+      <enclosure url="https://images.ecestaticos.com/y3nuIkIY0b9RsVv4D9va7-xWZmw=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F7d3%2Fed4%2F1ce%2F7d3ed41ced8462aec6c2eb5ca4d79b4e.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Las cotizadas españolas despiden 2026 con una decena de relevos al frente de sus cúpulas ejecutivas</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-30/nombramientos-consejeros-delegados-bolsa-espanola-1hms-1svm_4496132/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-30/nombramientos-consejeros-delegados-bolsa-espanola-1hms-1svm_4496132/</guid>
+      <pubDate>Wed, 30 Dec 2026 11:22:00 +0000</pubDate>
+      <description>La renovación afecta a banca, energía, industria y turismo, con perfiles internos y fichajes externos; Neinor Homes y Dominion culminarán sus relevos en 2027</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/V7jR4vt6mSUaQA3fie2Ppzpvbgo=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ffdc%2F42a%2F951%2Ffdc42a95163d0d66089e1c307817f772.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>La industria de defensa atrae en 2026 a empresas españolas de automoción, energía y textil</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-30/industria-defensa-empresas-automocion-1hms-1svm_4496147/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-30/industria-defensa-empresas-automocion-1hms-1svm_4496147/</guid>
+      <pubDate>Wed, 30 Dec 2026 11:19:00 +0000</pubDate>
+      <description>El Gobierno ha establecido contactos con Ford para evaluar el posible aprovechamiento de la capacidad industrial de su planta de Almussafes (Valencia) en futuros programas militares</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/cGrxFkMzfe3hSFH2IHPUfB6sGfE=/0x0:1200x900/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F3ea%2F393%2F9e9%2F3ea3939e962f83888be90720b76eb418.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Stellantis cede a Samsung SDI su 49% en la filial común de baterías StarPlus Energy</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-30/stellantis-samsung-sdi-starplus-energy-baterias-1hms_4496117/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-30/stellantis-samsung-sdi-starplus-energy-baterias-1hms_4496117/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:15:00 +0000</pubDate>
+      <description>El fabricante surcoreano asumirá el control total de la filial de baterías en Indiana, mientras ambas compañías mantienen su alianza para explorar nuevos proyectos industriales</description>
+      <author>EFE</author>
+      <enclosure url="https://images.ecestaticos.com/mLLWjO20bvuQ_3LS8NsrKOLwCBQ=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd75%2F3ec%2Febc%2Fd753ecebcee3ed08f555dc147d152249.jpg" type="image/jpeg" />
+    </item>
+    <item>
       <title>Audax firma un contrato de financiación de 13 millones para una planta fotovoltaica en Toledo</title>
       <link>https://www.elconfidencial.com/empresas/2026-12-30/audax-financiacion-planta-fotovoltaica-recas-1hms_4496116/</link>
       <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-30/audax-financiacion-planta-fotovoltaica-recas-1hms_4496116/</guid>
@@ -169,15 +196,6 @@
       <description>La operación afecta a tecnológicas, bancos, mineras y plataformas de movilidad, dentro de una estrategia para liberar recursos y destinarlos a nuevas oportunidades</description>
       <author>Europa Press</author>
       <enclosure url="https://images.ecestaticos.com/tV0p8qzJUzYckATqmNaTPS17GFk=/0x0:2272x1383/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F23a%2F96b%2Faaa%2F23a96baaad08bd93a457c01ef581f18a.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>José Ignacio Goirigolzarri: "La banca es un negocio de confianza; sin ella, un banco desaparece"</title>
-      <link>https://www.elconfidencial.com/empresas/2026-06-30/el-arte-de-crear-banca-jose-ignacio-goirigolzarri-bra_4380167/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-06-30/el-arte-de-crear-banca-jose-ignacio-goirigolzarri-bra_4380167/</guid>
-      <pubDate>Tue, 30 Jun 2026 03:00:00 +0000</pubDate>
-      <description>El presidente de Fad Juventud se une a El Arte de Crear para repasar casi cinco décadas en la primera línea de la banca española y una forma de entender el liderazgo en la que las personas, los principios y el ejemplo van siempre por delante</description>
-      <author>Sonia Pardo</author>
-      <enclosure url="https://images.ecestaticos.com/xf__Xb8oaS2YQgprj7xAJk_C-iI=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F2d4%2Fc99%2Faea%2F2d4c99aea86656c31f76d98aece310f4.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Cox se suma al reto del rally Dakar 2027 con el Aston Martin AMR Dreadnought by Prodrive</title>
@@ -349,24 +367,6 @@
       <description>La operación se ha acordado a través de Bipadosa, sociedad que controla a Megasa, y CSN Steel, que concentra los activos operativos de la compañía brasileña en Europa</description>
       <author>Europa Press</author>
       <enclosure url="https://images.ecestaticos.com/3hu-i_hIsZQkzSHL9hbX300MRtg=/0x0:1280x720/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F26f%2F112%2F24b%2F26f11224b680acae980e0b9851d7be76.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Carlos Moro: "El éxito es efímero: es estar cada día avanzando, mejorando y trabajando por un mundo mejor"</title>
-      <link>https://www.elconfidencial.com/empresas/2026-06-16/el-arte-de-crear-bodega-matarromera-carlos-moro-bra_4372812/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-06-16/el-arte-de-crear-bodega-matarromera-carlos-moro-bra_4372812/</guid>
-      <pubDate>Tue, 16 Jun 2026 03:00:00 +0000</pubDate>
-      <description>El fundador y presidente de Bodegas Familiares Matarromera se sienta en el sofá de El Arte de Crear para repasar casi cuatro décadas de aventura: del despacho de la Administración a la viña</description>
-      <author>Sonia Pardo</author>
-      <enclosure url="https://images.ecestaticos.com/dkcobG5JQ4VzrizqnvlpLj5CSRs=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fed8%2Fbe9%2Fbdf%2Fed8be9bdfae73a5fff4b93c31c8ffdd2.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Laura Erra: "Todo empezó con una pregunta: ¿y si hacemos la leche sin la vaca?"</title>
-      <link>https://www.elconfidencial.com/empresas/2026-06-09/el-arte-de-crear-liquats-vegetals-laura-erra-bra_4369079/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-06-09/el-arte-de-crear-liquats-vegetals-laura-erra-bra_4369079/</guid>
-      <pubDate>Tue, 09 Jun 2026 03:00:00 +0000</pubDate>
-      <description>La directora general de Liquats Vegetals (YOSOY) repasa en El Arte de Crear décadas de historia, su expansión en Europa y una forma de dirigir que pone el cuidado de las personas en el centro</description>
-      <author>Sonia Pardo</author>
-      <enclosure url="https://images.ecestaticos.com/y3nuIkIY0b9RsVv4D9va7-xWZmw=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F7d3%2Fed4%2F1ce%2F7d3ed41ced8462aec6c2eb5ca4d79b4e.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Países Bajos prohíbe a Meta vender sus gafas inteligentes en el país tras varias demandas</title>
