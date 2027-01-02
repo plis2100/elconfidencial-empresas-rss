@@ -5,7 +5,7 @@
     <link>https://www.elconfidencial.com/empresas/</link>
     <description>Todas las noticias de la sección Empresas de El Confidencial.</description>
     <language>es</language>
-    <lastBuildDate>Fri, 01 Jan 2027 22:21:05 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:17:50 +0100</lastBuildDate>
     <generator>GitHub Actions RSS Generator</generator>
     <ns0:link href="https://raw.githubusercontent.com/plis2100/elconfidencial-empresas-rss/main/rss.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -72,15 +72,6 @@
       <enclosure url="https://images.ecestaticos.com/vMlowPPvas1HU6K7to98hS3O5Kw=/0x0:1200x799/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fc6b%2F168%2F084%2Fc6b16808431b692c22833705aa8ea37e.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Las telecos redoblan su apuesta por el internet de las cosas en un mercado que roza los 58 millones de líneas en España</title>
-      <link>https://www.elconfidencial.com/empresas/2026-12-30/internet-cosas-telecomunicaciones-espana-1hms-1svm_4496105/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-30/internet-cosas-telecomunicaciones-espana-1hms-1svm_4496105/</guid>
-      <pubDate>Wed, 30 Dec 2026 12:10:00 +0000</pubDate>
-      <description>Los operadores amplían su negocio con soluciones para vehículos, suministros y fábricas, mientras Telefónica y Vodafone desarrollan plataformas de supervisión a distancia</description>
-      <author>Servimedia</author>
-      <enclosure url="https://images.ecestaticos.com/K6559OmdIymyQMCHmqJ9LYnOk6M=/0x0:1200x675/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F665%2Fe64%2Fea6%2F665e64ea6d4f278b7a954febcab779c4.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>El CEO de Kering (Gucci) se disculpa tras llamar "enfermos" a sus grandes clientes y la acción cae a mínimos de 10 años</title>
       <link>https://www.elconfidencial.com/empresas/2026-12-30/el-ceo-de-kering-gucci-llama_4496199/</link>
       <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-30/el-ceo-de-kering-gucci-llama_4496199/</guid>
@@ -142,6 +133,24 @@
       <description>La directora general de Liquats Vegetals (YOSOY) repasa en El Arte de Crear décadas de historia, su expansión en Europa y una forma de dirigir que pone el cuidado de las personas en el centro</description>
       <author>Sonia Pardo</author>
       <enclosure url="https://images.ecestaticos.com/y3nuIkIY0b9RsVv4D9va7-xWZmw=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F7d3%2Fed4%2F1ce%2F7d3ed41ced8462aec6c2eb5ca4d79b4e.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Javier Roza: "Las buenas empresas necesitan tener buenas personas"</title>
+      <link>https://www.elconfidencial.com/empresas/2026-06-02/el-arte-de-crear-arias-javier-roza-bra_4363971/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-06-02/el-arte-de-crear-arias-javier-roza-bra_4363971/</guid>
+      <pubDate>Tue, 02 Jun 2026 03:00:00 +0000</pubDate>
+      <description>El director general de Mantequerías Arias pasa por El Arte de Crear y resume su forma de dirigir en una idea sencilla: una empresa vale lo que vale su gente</description>
+      <author>Sonia Pardo</author>
+      <enclosure url="https://images.ecestaticos.com/bZlpeu4-_ZDjB0nSWAfEnbKotII=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fcff%2F758%2F8e7%2Fcff7588e7ba61cfb8e99f9f556f88e1d.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Las telecos redoblan su apuesta por el internet de las cosas en un mercado que roza los 58 millones de líneas en España</title>
+      <link>https://www.elconfidencial.com/empresas/2026-12-30/internet-cosas-telecomunicaciones-espana-1hms-1svm_4496105/</link>
+      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-12-30/internet-cosas-telecomunicaciones-espana-1hms-1svm_4496105/</guid>
+      <pubDate>Wed, 30 Dec 2026 12:10:00 +0000</pubDate>
+      <description>Los operadores amplían su negocio con soluciones para vehículos, suministros y fábricas, mientras Telefónica y Vodafone desarrollan plataformas de supervisión a distancia</description>
+      <author>Servimedia</author>
+      <enclosure url="https://images.ecestaticos.com/K6559OmdIymyQMCHmqJ9LYnOk6M=/0x0:1200x675/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F665%2Fe64%2Fea6%2F665e64ea6d4f278b7a954febcab779c4.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Las cotizadas españolas despiden 2026 con una decena de relevos al frente de sus cúpulas ejecutivas</title>
@@ -430,15 +439,6 @@
       <description>La automovilística nipona reacciona al alza tras conocerse propuestas de colaboración, mientras prepara despidos, cierres fabriles y afronta nuevas pérdidas</description>
       <author>EFE</author>
       <enclosure url="https://images.ecestaticos.com/YGepPBd6zwGJfMqfsWv7bQRHCoY=/0x0:2272x1532/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F1e1%2F31e%2F4a8%2F1e131e4a883d300919ed67825a0959c2.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Javier Roza: "Las buenas empresas necesitan tener buenas personas"</title>
-      <link>https://www.elconfidencial.com/empresas/2026-06-02/el-arte-de-crear-arias-javier-roza-bra_4363971/</link>
-      <guid isPermaLink="false">https://www.elconfidencial.com/empresas/2026-06-02/el-arte-de-crear-arias-javier-roza-bra_4363971/</guid>
-      <pubDate>Tue, 02 Jun 2026 03:00:00 +0000</pubDate>
-      <description>El director general de Mantequerías Arias pasa por El Arte de Crear y resume su forma de dirigir en una idea sencilla: una empresa vale lo que vale su gente</description>
-      <author>Sonia Pardo</author>
-      <enclosure url="https://images.ecestaticos.com/bZlpeu4-_ZDjB0nSWAfEnbKotII=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fcff%2F758%2F8e7%2Fcff7588e7ba61cfb8e99f9f556f88e1d.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Rafael Juan: "Con el éxito siempre deseas alcanzarlo y luego te das cuenta de que es efímero"</title>
